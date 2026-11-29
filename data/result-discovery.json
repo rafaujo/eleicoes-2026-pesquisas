@@ -1453,6 +1453,7 @@
     "e0d6b167fcfc41ce75cc",
     "e11c3aa8c52c048fb2a9",
     "e12cb4dbcb4a103988c3",
+    "e1bc2a5f64165656b4db",
     "e1ecf65fc82c5300d1ae",
     "e1f63146f19d26879ae3",
     "e1faea46e15957a9f733",
@@ -1654,6 +1655,15 @@
     "fffc7e3084915a3f157a"
   ],
   "pending": [
+    {
+      "election": "president-br",
+      "title": "Pesquisa BTG/Nexus mostra que Lula pode vencer as eleições no 1º turno no domingo (4/10) - Jornal Onze de Maio",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzNvSmRZZVhwRmZvWmZGZFYybUxoX3F3c2trdENJaTZwLTlFbGFvV3JYS3FHVjVScWthYUpOR2R4TzRlRTFpOTBsOHlCUkRQQlZGSWQ4WmQxM2RsYzA2NGdBcXF1UFo1LXVoNk1UWUJsTGQwUENLWWRJbEo1MzZZbVVYcTV0bGNUQ3VEbHBmTms1cDB6c2pHT3ZsMDNOZDlKYTFaTzQ4TnVDMEJEaHdza1JZUQ?oc=5",
+      "source": "Jornal Onze de Maio",
+      "published": "2026-11-27",
+      "pollster": "Nexus",
+      "key": "e1bc2a5f64165656b4db"
+    },
     {
       "election": "president-br",
       "title": "Lula escolheu Trabuco porque não tem ideia do que fazer com a economia, diz Flávio Bolsonaro - Folha de S.Paulo",
