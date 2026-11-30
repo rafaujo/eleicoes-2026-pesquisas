@@ -984,6 +984,7 @@
     "9ca2be31c40b01777472",
     "9cbcad63ab0c61f3ef4c",
     "9cf4401db1247f020ba4",
+    "9cfb00ac2860fb1b1df7",
     "9d0352dbda55de08b1c0",
     "9d03bdef54234ef6a9eb",
     "9d0c79ed7827607225ff",
@@ -1655,6 +1656,15 @@
     "fffc7e3084915a3f157a"
   ],
   "pending": [
+    {
+      "election": "president-br",
+      "title": "Pesquisa Gerp aponta Flávio Bolsonaro com 55% dos votos válidos e Lula com 45% no 2º turno - sentidohorario.com.br",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRDluRmxhanhqNEtfcmh5dFVLUnRlRWM1Qjh3bVRYaGFvcmpsQ1NpTGh3Z1M0MkF6VEYyYnIwc2lkS19HMmdrcVJmR3FPOUNvWmdMczlMR0x1VGRiSjdtRDZsbFRZWTgzN2pMdXg1TTA5ZGo2T0tXQXNsWG9uV1RLOEMxNTBkUnhPNTRxYWlHMHdOcFM1elU3dHBjdmEzVkJDQ1o4MDE5elcyVmo4RGUwSFp5NmtmcVMzVHMw?oc=5",
+      "source": "sentidohorario.com.br",
+      "published": "2026-11-30",
+      "pollster": "GERP",
+      "key": "9cfb00ac2860fb1b1df7"
+    },
     {
       "election": "president-br",
       "title": "Pesquisa BTG/Nexus mostra que Lula pode vencer as eleições no 1º turno no domingo (4/10) - Jornal Onze de Maio",
