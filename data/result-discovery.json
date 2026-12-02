@@ -74,6 +74,7 @@
     "0b3dc98facf228bb9e2e",
     "0b487f83095cbf5c62ca",
     "0b5c42760a626ccd21a1",
+    "0b6fa5452739725f278a",
     "0b9776014504de4c9355",
     "0b9afc891d56bd52974f",
     "0bc3fca9fe8c4d8d47be",
@@ -268,6 +269,7 @@
     "282f2ae442e44381e9f7",
     "290d5fbe3dcdb34a61e0",
     "29133d27348918160a06",
+    "29158e22504aa17f0c75",
     "293e96147008fa65d928",
     "295b0b80934e9d36488f",
     "298a493cbb017ad44574",
@@ -1657,6 +1659,15 @@
   ],
   "pending": [
     {
+      "election": "governor-sp",
+      "title": "Atlas/Bloomberg: Tarcísio tem o melhor saldo de imagem entre líderes políticos - O Liberal",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTlF1OFUzenEwWHl0bmZ4OWVJelBJZkVIc0dhcHZVZzRsdVBKclQ2OXI2eWdDUTI1Zi1MaUdCUUgzZzR4RGtpVjg2YUUtZkxUMWJISXNwNnJvVmtkY3dZcDlIWDNLVEd6UGVRb0RDc0YwYjlKZ2xzTk1RaWRSeGZ4SWNzVkNETU53SlNiV1dHZDFnRkRBMTlUZkJPcnQ3RVRXWVZVOFNzcWdHb3BxUkNZQXVOTjhJNXFwLS05VV9B?oc=5",
+      "source": "O Liberal",
+      "published": "2026-12-02",
+      "pollster": "AtlasIntel",
+      "key": "29158e22504aa17f0c75"
+    },
+    {
       "election": "president-br",
       "title": "Pesquisa Gerp aponta Flávio Bolsonaro com 55% dos votos válidos e Lula com 45% no 2º turno - sentidohorario.com.br",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRDluRmxhanhqNEtfcmh5dFVLUnRlRWM1Qjh3bVRYaGFvcmpsQ1NpTGh3Z1M0MkF6VEYyYnIwc2lkS19HMmdrcVJmR3FPOUNvWmdMczlMR0x1VGRiSjdtRDZsbFRZWTgzN2pMdXg1TTA5ZGo2T0tXQXNsWG9uV1RLOEMxNTBkUnhPNTRxYWlHMHdOcFM1elU3dHBjdmEzVkJDQ1o4MDE5elcyVmo4RGUwSFp5NmtmcVMzVHMw?oc=5",
@@ -1664,6 +1675,15 @@
       "published": "2026-11-30",
       "pollster": "GERP",
       "key": "9cfb00ac2860fb1b1df7"
+    },
+    {
+      "election": "president-br",
+      "title": "Flávio Bolsonaro aparece com 53% contra 47% de Lula no 2º turno, aponta PoderData/Aya - Blog do Wallace",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa3IzeWY0UGxlTV9NdS00bXF6Wl8yakplc0x0SWhJVFZoSTUtRWFmWGRwc3BZTUF6NVlBbnNNOElMNVktOW9sZFMtNXg4U19OQnZXXzEydkc5TGNQSnFUa204X0RhZ0I5NTBZeHRwRWlzMi10cDZ2RkJOZE1VNHh1WFRrcHl5dGJYaUdHUGhCQ0JIcW1JWnltWDFVWE1Bc1MtRy13eVAxNEpnQ3pjZWc?oc=5",
+      "source": "Blog do Wallace",
+      "published": "2026-11-28",
+      "pollster": "PoderData",
+      "key": "0b6fa5452739725f278a"
     },
     {
       "election": "president-br",
