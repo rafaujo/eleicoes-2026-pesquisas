@@ -1407,6 +1407,7 @@
     "d915a7261c769761c01d",
     "d94ae2efb8c590bf47e1",
     "d960ae55f7331dde0ecf",
+    "d97ecaffb5b7136ff51b",
     "d991ce6350183629d346",
     "d9cb0499c0c28a35dbd3",
     "da018a24a632d23be347",
@@ -1662,6 +1663,15 @@
     "fffc7e3084915a3f157a"
   ],
   "pending": [
+    {
+      "election": "president-br",
+      "title": "Pesquisa Gerp aponta Flávio Bolsonaro com 55% dos votos válidos e Lula com 45% no 2º turno - sentidohorario.com.br",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRDluRmxhanhqNEtfcmh5dFVLUnRlRWM1Qjh3bVRYaGFvcmpsQ1NpTGh3Z1M0MkF6VEYyYnIwc2lkS19HMmdrcVJmR3FPOUNvWmdMczlMR0x1VGRiSjdtRDZsbFRZWTgzN2pMdXg1TTA5ZGo2T0tXQXNsWG9uV1RLOEMxNTBkUnhPNTRxYWlHMHdOcFM1elU3dHBjdmEzVkJDQ1o4MDE5elcyVmo4RGUwSFp5NmtmcVMzVHMw?oc=5",
+      "source": "sentidohorario.com.br",
+      "published": "2026-12-04",
+      "pollster": "GERP",
+      "key": "d97ecaffb5b7136ff51b"
+    },
     {
       "election": "governor-sp",
       "title": "Atlas/Bloomberg: Tarcísio tem o melhor saldo de imagem entre líderes políticos - O Liberal",
