@@ -790,6 +790,7 @@
     "7cbd06a389f2c062d54c",
     "7cbd2ced70bb39a01245",
     "7cc3b58bd28f684f3cf7",
+    "7cd0380057ef6b4bd62f",
     "7cde497e01725cb5a408",
     "7ce3ca150cc8cd53f91c",
     "7d153134a260e2c531ab",
@@ -1026,6 +1027,7 @@
     "a072886064da3adb90ab",
     "a0a3fa90920cdbc02c6b",
     "a0c45630045f2aeb087e",
+    "a0cd3b01f1ab194f3cc7",
     "a0cd917af27b1aecf5c9",
     "a0e5bea0e7b7aaca2ee0",
     "a0ea6c2c5a0a30eecc60",
@@ -1471,6 +1473,7 @@
     "e27246f467ee31b55dc0",
     "e2b2be9618dd365d730a",
     "e308e5f99910091f5cf0",
+    "e3362d6bf3b3b60b03d4",
     "e346778e9ca9bf623821",
     "e388f116c3185eced87e",
     "e38f3fad90aa3520e721",
@@ -1674,6 +1677,24 @@
       "key": "d97ecaffb5b7136ff51b"
     },
     {
+      "election": "president-br",
+      "title": "Datafolha: Lula mantém 40% de avaliação negativa; positiva cai para 29% - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNTNWOEx6RThmVV91YWxNcWdJUHhHcFVHMzZfTkNDTExUUVpMdG5vMnQ3QVpteU1vWklORHZzREl6V1VIMGpnZ3ZJU2VKYkpoZHJERm1aQ3VOYlZwcEtxU3Ytbnh1OWpHOFJJRTAxRXp6ZnBmRTBKaThSRm51N19jeVdNYmZfQ3ItNnBQNEhfa2RtbFJvUWk4cGJiZlRWcGJmZGR2SlZUU0NTUQ?oc=5",
+      "source": "CNN Brasil",
+      "published": "2026-12-04",
+      "pollster": "Datafolha",
+      "key": "a0cd3b01f1ab194f3cc7"
+    },
+    {
+      "election": "president-br",
+      "title": "Pesquisa Vox Brasil aponta Flávio Bolsonaro à frente de Lula no 1º e no 2º turno - sentidohorario.com.br",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTFdUWGFsZGlmYXB6VkxyWlkwSzl3TnhEakVWdlR2QU9SeFVrYlMwdmVIQ1VaT19BcWtuYV9oM0xrcFIyUXNhYU51bUpNbFd0THlRYWVUZGhYUndIUm1WV0lIOEowaUhrbUZxMlkzcDI4YnJXa0doODZtUWh5ZjBCUXNIaVcwaWxjTktvUVRyQmlSX3h2blVoLWlJSlNLX0ltYWczQWlUQzFBTUF6S0hEWQ?oc=5",
+      "source": "sentidohorario.com.br",
+      "published": "2026-12-02",
+      "pollster": "Vox Brasil",
+      "key": "e3362d6bf3b3b60b03d4"
+    },
+    {
       "election": "governor-sp",
       "title": "Atlas/Bloomberg: Tarcísio tem o melhor saldo de imagem entre líderes políticos - O Liberal",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTlF1OFUzenEwWHl0bmZ4OWVJelBJZkVIc0dhcHZVZzRsdVBKclQ2OXI2eWdDUTI1Zi1MaUdCUUgzZzR4RGtpVjg2YUUtZkxUMWJISXNwNnJvVmtkY3dZcDlIWDNLVEd6UGVRb0RDc0YwYjlKZ2xzTk1RaWRSeGZ4SWNzVkNETU53SlNiV1dHZDFnRkRBMTlUZkJPcnQ3RVRXWVZVOFNzcWdHb3BxUkNZQXVOTjhJNXFwLS05VV9B?oc=5",
@@ -1720,12 +1741,12 @@
     },
     {
       "election": "president-br",
-      "title": "Quaest: Lula e Flávio Bolsonaro empatam em 42% no 2º turno e senador absorve votos de rivais - sentidohorario.com.br",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR194ZFZXaHpoYkJFWVJTa2ZYOEU4cTN1Qi1xM0k5VUtWU08wclQ5OG5Pbjg2RzJiMEk0NEFOakZZaXYyYjRzclFSMzFyY1BaSzUtdHJkbW1mcG9ZWENxdTIzYVdUZHdBNnZUVEFua3VIdXh2b0FqbUYwMjNLeEYwSjdjWFR1Z1AyZDhrVFZIeWJKME0zOWNJU0ZoRjA2VU9oQlB5ZVR4NkVYTDV6amV4NGI1UXhiUW5hLW9ac2d3?oc=5",
-      "source": "sentidohorario.com.br",
-      "published": "2026-11-24",
+      "title": "Pesquisa Quaest: onde Lula avançou e onde perdeu espaço na comparação entre 2022 e 2026 - VEJA",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTDFRMlNFU1VEMXhqTFlZTjBZM2g2b0M2ZjBwVnc2ZDlDTlFlTzFzZjRBVXluUXZ0MjhEUTk1MTdMSXFaOTladDVjMnkxTEVtNFgwd2VQdkdMQ2NVaENBMEhGWlZfSzRFZTZSQVM5MVVwRVRGcnFjLXB6LVdLZkw2b1hYVlZxOFdmcnVFamtrdno5cGJhT3VPbU1ENUk3b3VyaE5sb2h0WG1UOUdSQkszQzRycG1vQTFnVXJSRUd6OA?oc=5",
+      "source": "VEJA",
+      "published": "2026-11-25",
       "pollster": "Quaest",
-      "key": "b0ea33aee7d796f404ca"
+      "key": "7cd0380057ef6b4bd62f"
     },
     {
       "election": "president-br",
