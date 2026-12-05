@@ -1507,6 +1507,7 @@
     "e79ba4e2737d30f9e32c",
     "e7c67b7f300ef2c990f4",
     "e830a00111fc44231fc8",
+    "e86724882d8b90d03084",
     "e8760670bd721c7b1d12",
     "e8954f28cc7c8c128017",
     "e8c5f95bfd5fe67dfadc",
@@ -1667,6 +1668,15 @@
     "fffc7e3084915a3f157a"
   ],
   "pending": [
+    {
+      "election": "president-br",
+      "title": "Pesquisa Vox Brasil aponta Flávio Bolsonaro à frente de Lula no 1º e no 2º turno - sentidohorario.com.br",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTFdUWGFsZGlmYXB6VkxyWlkwSzl3TnhEakVWdlR2QU9SeFVrYlMwdmVIQ1VaT19BcWtuYV9oM0xrcFIyUXNhYU51bUpNbFd0THlRYWVUZGhYUndIUm1WV0lIOEowaUhrbUZxMlkzcDI4YnJXa0doODZtUWh5ZjBCUXNIaVcwaWxjTktvUVRyQmlSX3h2blVoLWlJSlNLX0ltYWczQWlUQzFBTUF6S0hEWQ?oc=5",
+      "source": "sentidohorario.com.br",
+      "published": "2026-12-05",
+      "pollster": "Vox Brasil",
+      "key": "e86724882d8b90d03084"
+    },
     {
       "election": "president-br",
       "title": "Pesquisa Gerp aponta Flávio Bolsonaro com 55% dos votos válidos e Lula com 45% no 2º turno - sentidohorario.com.br",
