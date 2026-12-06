@@ -93,6 +93,7 @@
     "0dac999b43694a7b2d7f",
     "0dd2e5f259a460ca7473",
     "0df4cf782d1b1f22539a",
+    "0e61c2173fcb1ee1e404",
     "0ea12fc892b42eac01ec",
     "0ee159ef25d38891568d",
     "0f1c1f22c5d3bfabeced",
@@ -1679,21 +1680,21 @@
     },
     {
       "election": "president-br",
+      "title": "Datafolha: Lula mantém 40% de avaliação negativa; positiva cai para 29% - CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNTNWOEx6RThmVV91YWxNcWdJUHhHcFVHMzZfTkNDTExUUVpMdG5vMnQ3QVpteU1vWklORHZzREl6V1VIMGpnZ3ZJU2VKYkpoZHJERm1aQ3VOYlZwcEtxU3Ytbnh1OWpHOFJJRTAxRXp6ZnBmRTBKaThSRm51N19jeVdNYmZfQ3ItNnBQNEhfa2RtbFJvUWk4cGJiZlRWcGJmZGR2SlZUU0NTUQ?oc=5",
+      "source": "CNN Brasil",
+      "published": "2026-12-05",
+      "pollster": "Datafolha",
+      "key": "0e61c2173fcb1ee1e404"
+    },
+    {
+      "election": "president-br",
       "title": "Pesquisa Gerp aponta Flávio Bolsonaro com 55% dos votos válidos e Lula com 45% no 2º turno - sentidohorario.com.br",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRDluRmxhanhqNEtfcmh5dFVLUnRlRWM1Qjh3bVRYaGFvcmpsQ1NpTGh3Z1M0MkF6VEYyYnIwc2lkS19HMmdrcVJmR3FPOUNvWmdMczlMR0x1VGRiSjdtRDZsbFRZWTgzN2pMdXg1TTA5ZGo2T0tXQXNsWG9uV1RLOEMxNTBkUnhPNTRxYWlHMHdOcFM1elU3dHBjdmEzVkJDQ1o4MDE5elcyVmo4RGUwSFp5NmtmcVMzVHMw?oc=5",
       "source": "sentidohorario.com.br",
       "published": "2026-12-04",
       "pollster": "GERP",
       "key": "d97ecaffb5b7136ff51b"
-    },
-    {
-      "election": "president-br",
-      "title": "Datafolha: Lula mantém 40% de avaliação negativa; positiva cai para 29% - CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNTNWOEx6RThmVV91YWxNcWdJUHhHcFVHMzZfTkNDTExUUVpMdG5vMnQ3QVpteU1vWklORHZzREl6V1VIMGpnZ3ZJU2VKYkpoZHJERm1aQ3VOYlZwcEtxU3Ytbnh1OWpHOFJJRTAxRXp6ZnBmRTBKaThSRm51N19jeVdNYmZfQ3ItNnBQNEhfa2RtbFJvUWk4cGJiZlRWcGJmZGR2SlZUU0NTUQ?oc=5",
-      "source": "CNN Brasil",
-      "published": "2026-12-04",
-      "pollster": "Datafolha",
-      "key": "a0cd3b01f1ab194f3cc7"
     },
     {
       "election": "president-br",
