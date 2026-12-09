@@ -289,6 +289,7 @@
     "2af03b6c599d49dd79ec",
     "2b082ba894e931760ca7",
     "2b15bf45d2ed203dddcf",
+    "2b19e216c96bb1dd6b66",
     "2b39f7a63733c9c07e0f",
     "2b464fb2551fc56ee5b1",
     "2b9e27aa48fbff370a60",
@@ -570,6 +571,7 @@
     "5998a3dae7b958bd7daf",
     "59a644db688c7c2da364",
     "59c75ecd6c40d9a7bf39",
+    "59fec48a1df6be2b4b7a",
     "5a42716ec438ddbfd1b1",
     "5a5d0fb44def7052685e",
     "5afd48113fffc70b6e4e",
@@ -1674,6 +1676,15 @@
       "title": "Pesquisa Vox Brasil aponta Flávio Bolsonaro à frente de Lula no 1º e no 2º turno - sentidohorario.com.br",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTFdUWGFsZGlmYXB6VkxyWlkwSzl3TnhEakVWdlR2QU9SeFVrYlMwdmVIQ1VaT19BcWtuYV9oM0xrcFIyUXNhYU51bUpNbFd0THlRYWVUZGhYUndIUm1WV0lIOEowaUhrbUZxMlkzcDI4YnJXa0doODZtUWh5ZjBCUXNIaVcwaWxjTktvUVRyQmlSX3h2blVoLWlJSlNLX0ltYWczQWlUQzFBTUF6S0hEWQ?oc=5",
       "source": "sentidohorario.com.br",
+      "published": "2026-12-08",
+      "pollster": "Vox Brasil",
+      "key": "2b19e216c96bb1dd6b66"
+    },
+    {
+      "election": "president-br",
+      "title": "Pesquisa Vox Brasil aponta Flávio Bolsonaro à frente de Lula no 1º e no 2º turno - sentidohorario.com.br",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTFdUWGFsZGlmYXB6VkxyWlkwSzl3TnhEakVWdlR2QU9SeFVrYlMwdmVIQ1VaT19BcWtuYV9oM0xrcFIyUXNhYU51bUpNbFd0THlRYWVUZGhYUndIUm1WV0lIOEowaUhrbUZxMlkzcDI4YnJXa0doODZtUWh5ZjBCUXNIaVcwaWxjTktvUVRyQmlSX3h2blVoLWlJSlNLX0ltYWczQWlUQzFBTUF6S0hEWQ?oc=5",
+      "source": "sentidohorario.com.br",
       "published": "2026-12-05",
       "pollster": "Vox Brasil",
       "key": "e86724882d8b90d03084"
@@ -1707,12 +1718,12 @@
     },
     {
       "election": "governor-sp",
-      "title": "Atlas/Bloomberg: Tarcísio tem o melhor saldo de imagem entre líderes políticos - O Liberal",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTlF1OFUzenEwWHl0bmZ4OWVJelBJZkVIc0dhcHZVZzRsdVBKclQ2OXI2eWdDUTI1Zi1MaUdCUUgzZzR4RGtpVjg2YUUtZkxUMWJISXNwNnJvVmtkY3dZcDlIWDNLVEd6UGVRb0RDc0YwYjlKZ2xzTk1RaWRSeGZ4SWNzVkNETU53SlNiV1dHZDFnRkRBMTlUZkJPcnQ3RVRXWVZVOFNzcWdHb3BxUkNZQXVOTjhJNXFwLS05VV9B?oc=5",
-      "source": "O Liberal",
+      "title": "Atlas/Bloomberg: Tarcísio tem o melhor saldo de imagem entre líderes políticos; Hugo Motta, o pior - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQY0pLYTZzbXdiM3ZvbEhIMXIzMDJWNENyaVBBVWg5OFBzVGdYM2QzaGhDb1dRVmZ4MW5abVRqQWpJdWtmS2xIUGN1UVBLNXZ3Y2NDRU96bl9NQ3N5OGFCaFNnQWR6NndpTFBVcUdsUWQwb01aQUZoTTIxNHhxTWpXRjVtQ2ttSnJ0ZjEzTzFsZTFISzZOdk5hZzBIa091ZGo2X2tZWkhHX1B6RVBaMlhnRXF1eHBKMUNQX01BbzE0eVV3RzVUVi1uZFFHZ005Nmo4clHSAdcBQVVfeXFMTTYxbVMzU1FFQ0ZGb2hzTUFSU1ZpTmhva2FqcERQcDBMNkxvc0NOMWp5cTZWbE53SEJzVVVZbS1PX0dBTzdwbFZ5cVVrclhuUElBWU82XzlGQklPZ2FtYWRPRXM3Z1RDdUhaZDRxVVNzdnJRZ2hiUXVITmRzb0RLbkI1LXRkUGhFaEhiOGo1RVMtRUpnSkowTEttV0dZc3NMcGVwZmlfQm1nUkV1dnpkVEdpLVhqMy1neUZJU3FXbVJwalQyRzFfSjRkTnFmTlplU3M4a2FqaVE?oc=5",
+      "source": "Estadão",
       "published": "2026-12-02",
       "pollster": "AtlasIntel",
-      "key": "29158e22504aa17f0c75"
+      "key": "59fec48a1df6be2b4b7a"
     },
     {
       "election": "president-br",
