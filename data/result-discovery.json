@@ -887,6 +887,7 @@
     "8bb9fc5b61e0a926cd34",
     "8bbb91d8f1f792ca37a2",
     "8bd90b13dfe977887fa1",
+    "8bd9f32c504d6203a9c2",
     "8bf0f75c14482a4480dd",
     "8c1eca563623642dd94c",
     "8c4aaf9e1ed060f39261",
@@ -1671,6 +1672,15 @@
     "fffc7e3084915a3f157a"
   ],
   "pending": [
+    {
+      "election": "president-br",
+      "title": "DECISÃO 2026: Flávio Bolsonaro tem 55% dos votos válidos contra 45% de Lula no segundo turno, aponta pesquisa Gerp - Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQenJMSEotYjRvWXIzOV9hWkRjbHhhZlR1N3RVOGRzTFFXS0g4em5GWGU3NUtCeVBqNzFNXzR0TU5QNGhNYl9tNkI1ZDVFVWNPRlZMcFBRY1lfZzBFUHZGSE44V3JLUjRwWWRWSUNYRklZd2wzdVJORDYxQkttbF9YMk14Y0pzY282c1NHRzQ1RUlwUzlRWHFPQVZ5TlNubGlTZGJXdFpZTkFHZzV6NVVROWJ3MEFxb0pCTUxlSzhfT212c3BhcVJtWHloanB1bkpI?oc=5",
+      "source": "Times Brasil | CNBC",
+      "published": "2026-12-09",
+      "pollster": "GERP",
+      "key": "8bd9f32c504d6203a9c2"
+    },
     {
       "election": "president-br",
       "title": "Pesquisa Vox Brasil aponta Flávio Bolsonaro à frente de Lula no 1º e no 2º turno - sentidohorario.com.br",
