@@ -1133,6 +1133,7 @@
     "afa458b044bc4f0abf90",
     "afb93bded94b5ebdc974",
     "afcc9a83419afd8559bd",
+    "aff88fcb9d5c842a63fe",
     "affc702594575e0f199f",
     "b01b960fe2f39540b690",
     "b083adfd43ce8fab61fe",
@@ -1674,6 +1675,15 @@
     "fffc7e3084915a3f157a"
   ],
   "pending": [
+    {
+      "election": "president-br",
+      "title": "Real Time Big Data: Flávio mantém 52% contra 48% de Lula nos votos válidos a 2 dias do 2º turno - Rádio Corredor",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdFNJV2VZZWEtYWNFQVhPUVFmNTExQm03YWZHd1FnTUVtazZLX1ljRGE2T3RnanZMd293dUh1UFdjVnZVWEhydWtDLS1IblBpci1DcmswNXhhVXRpUk9LRjY3SmpvckJvYmo4dkdFbWJ1eFJCTTRZN21weTJNWlpIeUM5Rm1BandTdU81ZXBfRTVMTEpSdjc5elhQMzlTRndVYWVpRmVYbDJ3cjJXUy1HVGR3cHduTkdUR1JmTzNBd1lxajU5cUE?oc=5",
+      "source": "Rádio Corredor",
+      "published": "2026-12-19",
+      "pollster": "Real Time Big Data",
+      "key": "aff88fcb9d5c842a63fe"
+    },
     {
       "election": "president-br",
       "title": "Sob Lula, 53% não têm R$ 500 para emergência, diz PoderData - Poder360",
