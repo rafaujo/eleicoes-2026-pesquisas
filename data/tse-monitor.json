@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://dadosabertos.tse.jus.br/dataset/pesquisas-eleitorais-2026",
-  "sourceGeneratedAt": "2026-12-22 06:38:57",
+  "sourceGeneratedAt": "22/12/2026 05:46:43",
   "seenProtocols": [
     "BR000012026",
     "BR000492026",
@@ -1454,8 +1454,8 @@
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
       "contractors": [
-        "EMPRESA FOLHA DA MANHA S.A.",
-        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
+        "EMPRESA FOLHA DA MANHA S.A."
       ]
     },
     "BR001362026": {
@@ -1486,25 +1486,29 @@
     },
     "BR001482026": {
       "protocol": "BR001482026",
-      "registeredAt": "2026-09-26",
+      "registeredAt": "2026-09-26 17:07:29",
       "fieldStart": "2026-09-29",
       "fieldEnd": "2026-10-01",
       "disclosureDate": "2026-10-02",
       "sample": 2100,
       "company": "INSTITUTO VOX BRASIL OPINIAO E PESQUISAS LTDA",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO VOX BRASIL OPINIAO E PESQUISAS LTDA"
+      ]
     },
     "BR001522026": {
       "protocol": "BR001522026",
-      "registeredAt": "2026-10-13",
+      "registeredAt": "2026-10-13 12:24:15",
       "fieldStart": "2026-10-14",
       "fieldEnd": "2026-10-16",
       "disclosureDate": "2026-10-19",
       "sample": 2100,
       "company": "INSTITUTO RANKING DE PESQUISA LTDA",
       "tradeName": "INSTITUTO RANKING PESQUISA",
-      "contractors": []
+      "contractors": [
+        "INTELIGENCIA.COM SERVICOS LTDA / FONTE 83"
+      ]
     },
     "BR001642026": {
       "protocol": "BR001642026",
@@ -1534,25 +1538,29 @@
     },
     "BR001982026": {
       "protocol": "BR001982026",
-      "registeredAt": "2026-09-27",
+      "registeredAt": "2026-09-27 14:45:46",
       "fieldStart": "2026-09-30",
       "fieldEnd": "2026-10-03",
       "disclosureDate": "2026-10-03",
       "sample": 5000,
       "company": "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA.",
       "tradeName": "PALVER",
-      "contractors": []
+      "contractors": [
+        "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA."
+      ]
     },
     "BR002232026": {
       "protocol": "BR002232026",
-      "registeredAt": "2026-10-11",
+      "registeredAt": "2026-10-11 21:22:16",
       "fieldStart": "2026-10-13",
       "fieldEnd": "2026-10-15",
       "disclosureDate": "2026-10-17",
       "sample": 1500,
       "company": "IPESPE INST DE PESQUISAS SOCIAIS POLITICAS E ECONOMICAS",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "IPESPE INST DE PESQUISAS SOCIAIS POLITICAS E ECONOMICAS"
+      ]
     },
     "BR002422026": {
       "protocol": "BR002422026",
@@ -1595,14 +1603,17 @@
     },
     "BR003042026": {
       "protocol": "BR003042026",
-      "registeredAt": "2026-09-18",
+      "registeredAt": "2026-09-18 18:09:20",
       "fieldStart": "2026-09-22",
       "fieldEnd": "2026-09-24",
       "disclosureDate": "2026-09-24",
       "sample": 2002,
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "EMPRESA FOLHA DA MANHA S.A.",
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
+      ]
     },
     "BR003392026": {
       "protocol": "BR003392026",
@@ -1710,14 +1721,16 @@
     },
     "BR004662026": {
       "protocol": "BR004662026",
-      "registeredAt": "2026-10-09",
+      "registeredAt": "2026-10-09 19:35:01",
       "fieldStart": "2026-10-13",
       "fieldEnd": "2026-10-15",
       "disclosureDate": "2026-10-15",
       "sample": 2520,
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "EMPRESA FOLHA DA MANHA S.A."
+      ]
     },
     "BR004672026": {
       "protocol": "BR004672026",
@@ -1747,14 +1760,16 @@
     },
     "BR004852026": {
       "protocol": "BR004852026",
-      "registeredAt": "2026-09-15",
+      "registeredAt": "2026-09-15 18:01:06",
       "fieldStart": "2026-09-18",
       "fieldEnd": "2026-09-20",
       "disclosureDate": "2026-09-21",
       "sample": 2000,
       "company": "NEXUS PESQUISA E INTELIGENCIA DE DADOS LTDA",
       "tradeName": "NEXUS",
-      "contractors": []
+      "contractors": [
+        "BANCO BTG PACTUAL S.A."
+      ]
     },
     "BR004902026": {
       "protocol": "BR004902026",
@@ -1797,14 +1812,16 @@
     },
     "BR005092026": {
       "protocol": "BR005092026",
-      "registeredAt": "2026-09-23",
+      "registeredAt": "2026-09-23 12:11:45",
       "fieldStart": "2026-09-30",
       "fieldEnd": "2026-10-02",
       "disclosureDate": "2026-09-29",
       "sample": 2400,
       "company": "GERP MERCADOLOGIA LTDA",
       "tradeName": "GRUPO GERP GERP MERCADO GERP OPINIAO GERPAUDIT",
-      "contractors": []
+      "contractors": [
+        "GERP MERCADOLOGIA LTDA"
+      ]
     },
     "BR005102026": {
       "protocol": "BR005102026",
@@ -1834,25 +1851,29 @@
     },
     "BR005302026": {
       "protocol": "BR005302026",
-      "registeredAt": "2026-08-25",
+      "registeredAt": "2026-08-25 20:56:29",
       "fieldStart": "2026-08-27",
       "fieldEnd": "2026-08-30",
       "disclosureDate": "2026-08-31",
       "sample": 1800,
       "company": "INSTITUTO DE PESQUISAS PERFIL LTDA",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "BDC COMUNICACOES LTDA"
+      ]
     },
     "BR005312026": {
       "protocol": "BR005312026",
-      "registeredAt": "2026-09-23",
+      "registeredAt": "2026-09-23 18:05:56",
       "fieldStart": "2026-09-25",
       "fieldEnd": "2026-09-28",
       "disclosureDate": "2026-09-29",
       "sample": 1104,
       "company": "QUAEST PESQUISAS, CONSULTORIA E PROJETOS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
+      ]
     },
     "BR005482026": {
       "protocol": "BR005482026",
@@ -1958,25 +1979,29 @@
     },
     "BR006502026": {
       "protocol": "BR006502026",
-      "registeredAt": "2026-10-07",
+      "registeredAt": "2026-10-07 20:15:33",
       "fieldStart": "2026-10-07",
       "fieldEnd": "2026-10-10",
       "disclosureDate": "2026-10-13",
       "sample": 2000,
       "company": "100% CIDADES PARTICIPACOES LTDA",
       "tradeName": "100 CIDADES",
-      "contractors": []
+      "contractors": [
+        "FUTURA CONSULTORIA E ASSESSORIA LTDA / FUTURA"
+      ]
     },
     "BR006522026": {
       "protocol": "BR006522026",
-      "registeredAt": "2026-10-10",
+      "registeredAt": "2026-10-10 17:51:35",
       "fieldStart": "2026-10-13",
       "fieldEnd": "2026-10-15",
       "disclosureDate": "2026-10-16",
       "sample": 2002,
       "company": "MDA-PESQUISA DE OPINIAO PUBLICA E CONSULT. ESTATIST. LTDA - EPP",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "CONFEDERACAO NACIONAL DO TRANSPORTE"
+      ]
     },
     "BR006622026": {
       "protocol": "BR006622026",
@@ -1993,14 +2018,16 @@
     },
     "BR006982026": {
       "protocol": "BR006982026",
-      "registeredAt": "2026-09-24",
+      "registeredAt": "2026-09-24 16:42:46",
       "fieldStart": "2026-09-27",
       "fieldEnd": "2026-09-29",
       "disclosureDate": "2026-09-30",
       "sample": 2000,
       "company": "INSTITUTO INDEXA PESQUISAS LTDA",
       "tradeName": "INDEXA PESQUISAS",
-      "contractors": []
+      "contractors": [
+        "AGENCIA ESTADO S.A / AGENCIA ESTADO"
+      ]
     },
     "BR006992026": {
       "protocol": "BR006992026",
@@ -2012,8 +2039,8 @@
       "company": "QUAEST PESQUISAS, CONSULTORIA E PROJETOS LTDA.",
       "tradeName": "",
       "contractors": [
-        "TELEVISAO PARAIBA LTDA / TV PARAIBA",
-        "TELEVISAO CABO BRANCO LTDA / TV CABO BRANCO"
+        "TELEVISAO CABO BRANCO LTDA / TV CABO BRANCO",
+        "TELEVISAO PARAIBA LTDA / TV PARAIBA"
       ]
     },
     "BR007172026": {
@@ -2070,36 +2097,42 @@
     },
     "BR007452026": {
       "protocol": "BR007452026",
-      "registeredAt": "2026-09-18",
+      "registeredAt": "2026-09-18 21:43:47",
       "fieldStart": "2026-09-21",
       "fieldEnd": "2026-09-25",
       "disclosureDate": "2026-09-24",
       "sample": 1064,
       "company": "NILSON ANTONIO GONCALVES DE SOUZA LTDA",
       "tradeName": "CLENIX COMUNICACAO",
-      "contractors": []
+      "contractors": [
+        "NILSON ANTONIO GONCALVES DE SOUZA LTDA"
+      ]
     },
     "BR007492026": {
       "protocol": "BR007492026",
-      "registeredAt": "2026-09-11",
+      "registeredAt": "2026-09-11 19:50:23",
       "fieldStart": "2026-09-11",
       "fieldEnd": "2026-09-17",
       "disclosureDate": "2026-09-17",
       "sample": 2000,
       "company": "100% CIDADES PARTICIPACOES LTDA",
       "tradeName": "100 CIDADES",
-      "contractors": []
+      "contractors": [
+        "FUTURA CONSULTORIA E ASSESSORIA LTDA / FUTURA"
+      ]
     },
     "BR007592026": {
       "protocol": "BR007592026",
-      "registeredAt": "2026-09-28",
+      "registeredAt": "2026-09-28 21:26:50",
       "fieldStart": "2026-09-29",
       "fieldEnd": "2026-09-30",
       "disclosureDate": "2026-10-03",
       "sample": 300,
       "company": "LUIZ MIGUEL DE OLIVEIRA",
       "tradeName": "L3 SISTEMAS E CONSULTORIA",
-      "contractors": []
+      "contractors": [
+        "LUIZ MIGUEL DE OLIVEIRA"
+      ]
     },
     "BR007682026": {
       "protocol": "BR007682026",
@@ -2155,14 +2188,16 @@
     },
     "BR008202026": {
       "protocol": "BR008202026",
-      "registeredAt": "2026-10-14",
+      "registeredAt": "2026-10-14 22:57:00",
       "fieldStart": "2026-10-15",
       "fieldEnd": "2026-10-19",
       "disclosureDate": "2026-10-20",
       "sample": 2700,
       "company": "ALFA INTELIGENCIA E SERVICOS DE SOFTWARE E OPINIAO S/A",
       "tradeName": "ALFA INTELIGENCIA",
-      "contractors": []
+      "contractors": [
+        "ALFA INTELIGENCIA E SERVICOS DE SOFTWARE E OPINIAO S/A"
+      ]
     },
     "BR008282026": {
       "protocol": "BR008282026",
@@ -2192,14 +2227,16 @@
     },
     "BR008602026": {
       "protocol": "BR008602026",
-      "registeredAt": "2026-09-14",
+      "registeredAt": "2026-09-14 17:34:13",
       "fieldStart": "2026-09-15",
       "fieldEnd": "2026-09-20",
       "disclosureDate": "2026-09-20",
       "sample": 5000,
       "company": "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA.",
       "tradeName": "PALVER",
-      "contractors": []
+      "contractors": [
+        "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA."
+      ]
     },
     "BR008752026": {
       "protocol": "BR008752026",
@@ -2243,36 +2280,42 @@
     },
     "BR008952026": {
       "protocol": "BR008952026",
-      "registeredAt": "2026-09-23",
+      "registeredAt": "2026-09-23 21:14:42",
       "fieldStart": "2026-09-26",
       "fieldEnd": "2026-09-28",
       "disclosureDate": "2026-09-29",
       "sample": 2100,
       "company": "INSTITUTO VOX BRASIL OPINIAO E PESQUISAS LTDA",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO VOX BRASIL OPINIAO E PESQUISAS LTDA"
+      ]
     },
     "BR009192026": {
       "protocol": "BR009192026",
-      "registeredAt": "2026-09-04",
+      "registeredAt": "2026-09-04 14:03:03",
       "fieldStart": "2026-09-06",
       "fieldEnd": "2026-09-08",
       "disclosureDate": "2026-09-10",
       "sample": 1500,
       "company": "DATAVERO PESQUISA E CONSULTORIA LTDA",
       "tradeName": "DATAVERO INSTITUTO DE PESQUISAS",
-      "contractors": []
+      "contractors": [
+        "TL COMUNICACAO E MARKETING LTDA"
+      ]
     },
     "BR009332026": {
       "protocol": "BR009332026",
-      "registeredAt": "2026-10-04",
+      "registeredAt": "2026-10-04 13:01:09",
       "fieldStart": "2026-10-06",
       "fieldEnd": "2026-10-08",
       "disclosureDate": "2026-10-10",
       "sample": 1500,
       "company": "IPESPE INST DE PESQUISAS SOCIAIS POLITICAS E ECONOMICAS",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "IPESPE INST DE PESQUISAS SOCIAIS POLITICAS E ECONOMICAS"
+      ]
     },
     "BR009372026": {
       "protocol": "BR009372026",
@@ -2355,14 +2398,16 @@
     },
     "BR009992026": {
       "protocol": "BR009992026",
-      "registeredAt": "2026-09-27",
+      "registeredAt": "2026-09-27 18:58:38",
       "fieldStart": "2026-09-27",
       "fieldEnd": "2026-10-02",
       "disclosureDate": "2026-10-03",
       "sample": 5000,
       "company": "ATLASINTEL TECNOLOGIA DE DADOS LTDA",
       "tradeName": "ATLASINTEL",
-      "contractors": []
+      "contractors": [
+        "ATLASINTEL TECNOLOGIA DE DADOS LTDA"
+      ]
     },
     "BR010152026": {
       "protocol": "BR010152026",
@@ -2444,25 +2489,29 @@
     },
     "BR011072026": {
       "protocol": "BR011072026",
-      "registeredAt": "2026-10-11",
+      "registeredAt": "2026-10-11 22:59:29",
       "fieldStart": "2026-10-12",
       "fieldEnd": "2026-10-16",
       "disclosureDate": "2026-10-17",
       "sample": 15554,
       "company": "INSTITUTO VERITA LTDA",
       "tradeName": "VERITA",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO VERITA LTDA"
+      ]
     },
     "BR011222026": {
       "protocol": "BR011222026",
-      "registeredAt": "2026-09-24",
+      "registeredAt": "2026-09-24 18:41:11",
       "fieldStart": "2026-09-24",
       "fieldEnd": "2026-09-29",
       "disclosureDate": "2026-09-30",
       "sample": 2000,
       "company": "100% CIDADES PARTICIPACOES LTDA",
       "tradeName": "100 CIDADES",
-      "contractors": []
+      "contractors": [
+        "FUTURA CONSULTORIA E ASSESSORIA LTDA / FUTURA"
+      ]
     },
     "BR011462026": {
       "protocol": "BR011462026",
@@ -2505,14 +2554,16 @@
     },
     "BR012092026": {
       "protocol": "BR012092026",
-      "registeredAt": "2026-10-07",
+      "registeredAt": "2026-10-07 20:11:49",
       "fieldStart": "2026-10-10",
       "fieldEnd": "2026-10-12",
       "disclosureDate": "2026-10-13",
       "sample": 3000,
       "company": "PODERDATA PESQUISA, JORNALISMO E COMUNICACAO LTDA",
       "tradeName": "PODERDATA",
-      "contractors": []
+      "contractors": [
+        "PODERDATA PESQUISA, JORNALISMO E COMUNICACAO LTDA"
+      ]
     },
     "BR012122026": {
       "protocol": "BR012122026",
@@ -2589,8 +2640,8 @@
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
       "contractors": [
-        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
-        "EMPRESA FOLHA DA MANHA S.A."
+        "EMPRESA FOLHA DA MANHA S.A.",
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
       ]
     },
     "BR012802026": {
@@ -2762,14 +2813,16 @@
     },
     "BR015742026": {
       "protocol": "BR015742026",
-      "registeredAt": "2026-09-23",
+      "registeredAt": "2026-09-23 08:30:00",
       "fieldStart": "2026-09-23",
       "fieldEnd": "2026-09-28",
       "disclosureDate": "2026-09-29",
       "sample": 600,
       "company": "NELSON RANNIERI TIRONE LTDA",
       "tradeName": "STATS - PESQUISA E GESTAO",
-      "contractors": []
+      "contractors": [
+        "ASSOCIACAO PARA O DESENVOLVIMENTO DE UBERABA - ADUB / ADUB - ASSOCIACAO PARA O DESENVOLVIMENTO DE UBERABA"
+      ]
     },
     "BR015982026": {
       "protocol": "BR015982026",
@@ -2864,14 +2917,17 @@
     },
     "BR017082026": {
       "protocol": "BR017082026",
-      "registeredAt": "2026-09-27",
+      "registeredAt": "2026-09-27 16:34:39",
       "fieldStart": "2026-10-03",
       "fieldEnd": "2026-10-03",
       "disclosureDate": "2026-10-03",
       "sample": 4006,
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "EMPRESA FOLHA DA MANHA S.A.",
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
+      ]
     },
     "BR017172026": {
       "protocol": "BR017172026",
@@ -2927,14 +2983,16 @@
     },
     "BR017942026": {
       "protocol": "BR017942026",
-      "registeredAt": "2026-10-18",
+      "registeredAt": "2026-10-18 14:07:13",
       "fieldStart": "2026-10-22",
       "fieldEnd": "2026-10-24",
       "disclosureDate": "2026-10-24",
       "sample": 5000,
       "company": "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA.",
       "tradeName": "PALVER",
-      "contractors": []
+      "contractors": [
+        "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA."
+      ]
     },
     "BR017992026": {
       "protocol": "BR017992026",
@@ -2990,14 +3048,16 @@
     },
     "BR018232026": {
       "protocol": "BR018232026",
-      "registeredAt": "2026-10-18",
+      "registeredAt": "2026-10-18 21:07:26",
       "fieldStart": "2026-10-19",
       "fieldEnd": "2026-10-23",
       "disclosureDate": "2026-10-24",
       "sample": 1200,
       "company": "SIMPLEX CONSULTORIA ECONOMICA E EMPRESARIAL LTDA",
       "tradeName": "SIMPLEX CONSULTORIA ECONOMICA E EMPRESARIAL",
-      "contractors": []
+      "contractors": [
+        "SIMPLEX CONSULTORIA ECONOMICA E EMPRESARIAL LTDA"
+      ]
     },
     "BR018252026": {
       "protocol": "BR018252026",
@@ -3197,25 +3257,29 @@
     },
     "BR020092026": {
       "protocol": "BR020092026",
-      "registeredAt": "2026-10-18",
+      "registeredAt": "2026-10-18 21:50:15",
       "fieldStart": "2026-10-22",
       "fieldEnd": "2026-10-24",
       "disclosureDate": "2026-10-24",
       "sample": 1500,
       "company": "DATAVERO PESQUISA E CONSULTORIA LTDA",
       "tradeName": "DATAVERO INSTITUTO DE PESQUISAS",
-      "contractors": []
+      "contractors": [
+        "TL COMUNICACAO E MARKETING LTDA"
+      ]
     },
     "BR020322026": {
       "protocol": "BR020322026",
-      "registeredAt": "2026-09-12",
+      "registeredAt": "2026-09-12 21:55:35",
       "fieldStart": "2026-09-13",
       "fieldEnd": "2026-09-18",
       "disclosureDate": "2026-09-18",
       "sample": 40500,
       "company": "INSTITUTO VERITA LTDA",
       "tradeName": "VERITA",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO VERITA LTDA"
+      ]
     },
     "BR020682026": {
       "protocol": "BR020682026",
@@ -3253,8 +3317,8 @@
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
       "contractors": [
-        "EMPRESA FOLHA DA MANHA S.A.",
-        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
+        "EMPRESA FOLHA DA MANHA S.A."
       ]
     },
     "BR020962026": {
@@ -3298,25 +3362,29 @@
     },
     "BR021362026": {
       "protocol": "BR021362026",
-      "registeredAt": "2026-10-18",
+      "registeredAt": "2026-10-18 10:42:29",
       "fieldStart": "2026-10-21",
       "fieldEnd": "2026-10-23",
       "disclosureDate": "2026-10-24",
       "sample": 2002,
       "company": "MDA-PESQUISA DE OPINIAO PUBLICA E CONSULT. ESTATIST. LTDA - EPP",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "CONFEDERACAO NACIONAL DO TRANSPORTE"
+      ]
     },
     "BR021422026": {
       "protocol": "BR021422026",
-      "registeredAt": "2026-09-07",
+      "registeredAt": "2026-09-07 12:11:56",
       "fieldStart": "2026-09-08",
       "fieldEnd": "2026-09-10",
       "disclosureDate": "2026-09-13",
       "sample": 1500,
       "company": "BADRA COMUNICACAO LTDA",
       "tradeName": "BADRA COMUNICACAO",
-      "contractors": []
+      "contractors": [
+        "BADRA COMUNICACAO LTDA"
+      ]
     },
     "BR021672026": {
       "protocol": "BR021672026",
@@ -3333,14 +3401,17 @@
     },
     "BR021972026": {
       "protocol": "BR021972026",
-      "registeredAt": "2026-09-27",
+      "registeredAt": "2026-09-27 08:06:36",
       "fieldStart": "2026-10-02",
       "fieldEnd": "2026-10-03",
       "disclosureDate": "2026-10-03",
       "sample": 3702,
       "company": "QUAEST PESQUISAS, CONSULTORIA E PROJETOS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
+        "EDITORA GLOBO S/A / EDITORA GLOBO"
+      ]
     },
     "BR022092026": {
       "protocol": "BR022092026",
@@ -3487,14 +3558,16 @@
     },
     "BR023222026": {
       "protocol": "BR023222026",
-      "registeredAt": "2026-09-04",
+      "registeredAt": "2026-09-04 20:05:32",
       "fieldStart": "2026-09-04",
       "fieldEnd": "2026-09-09",
       "disclosureDate": "2026-09-10",
       "sample": 2000,
       "company": "100% CIDADES PARTICIPACOES LTDA",
       "tradeName": "100 CIDADES",
-      "contractors": []
+      "contractors": [
+        "FUTURA CONSULTORIA E ASSESSORIA LTDA / FUTURA"
+      ]
     },
     "BR023292026": {
       "protocol": "BR023292026",
@@ -3550,25 +3623,29 @@
     },
     "BR023482026": {
       "protocol": "BR023482026",
-      "registeredAt": "2026-10-16",
+      "registeredAt": "2026-10-16 17:37:34",
       "fieldStart": "2026-10-20",
       "fieldEnd": "2026-10-21",
       "disclosureDate": "2026-10-22",
       "sample": 2000,
       "company": "INSTITUTO INDEXA PESQUISAS LTDA",
       "tradeName": "INDEXA PESQUISAS",
-      "contractors": []
+      "contractors": [
+        "AGENCIA ESTADO S.A / AGENCIA ESTADO"
+      ]
     },
     "BR023672026": {
       "protocol": "BR023672026",
-      "registeredAt": "2026-10-10",
+      "registeredAt": "2026-10-10 23:11:54",
       "fieldStart": "2026-10-13",
       "fieldEnd": "2026-10-15",
       "disclosureDate": "2026-10-16",
       "sample": 1500,
       "company": "DATAVERO PESQUISA E CONSULTORIA LTDA",
       "tradeName": "DATAVERO INSTITUTO DE PESQUISAS",
-      "contractors": []
+      "contractors": [
+        "TL COMUNICACAO E MARKETING LTDA"
+      ]
     },
     "BR023862026": {
       "protocol": "BR023862026",
@@ -3624,36 +3701,42 @@
     },
     "BR024182026": {
       "protocol": "BR024182026",
-      "registeredAt": "2026-10-13",
+      "registeredAt": "2026-10-13 21:49:31",
       "fieldStart": "2026-10-13",
       "fieldEnd": "2026-10-18",
       "disclosureDate": "2026-10-19",
       "sample": 5000,
       "company": "ATLASINTEL TECNOLOGIA DE DADOS LTDA",
       "tradeName": "ATLASINTEL",
-      "contractors": []
+      "contractors": [
+        "ATLASINTEL TECNOLOGIA DE DADOS LTDA"
+      ]
     },
     "BR024212026": {
       "protocol": "BR024212026",
-      "registeredAt": "2026-09-24",
+      "registeredAt": "2026-09-24 19:37:36",
       "fieldStart": "2026-09-28",
       "fieldEnd": "2026-09-30",
       "disclosureDate": "2026-09-30",
       "sample": 500,
       "company": "INSTITUTO DE PESQUISAS PERFIL LTDA",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO DE PESQUISAS PERFIL LTDA"
+      ]
     },
     "BR024312026": {
       "protocol": "BR024312026",
-      "registeredAt": "2026-09-27",
+      "registeredAt": "2026-09-27 17:05:54",
       "fieldStart": "2026-09-29",
       "fieldEnd": "2026-10-03",
       "disclosureDate": "2026-10-03",
       "sample": 2000,
       "company": "100% CIDADES PARTICIPACOES LTDA",
       "tradeName": "100 CIDADES",
-      "contractors": []
+      "contractors": [
+        "FUTURA CONSULTORIA E ASSESSORIA LTDA / FUTURA"
+      ]
     },
     "BR024442026": {
       "protocol": "BR024442026",
@@ -3748,25 +3831,29 @@
     },
     "BR025862026": {
       "protocol": "BR025862026",
-      "registeredAt": "2026-10-13",
+      "registeredAt": "2026-10-13 20:10:03",
       "fieldStart": "2026-10-16",
       "fieldEnd": "2026-10-18",
       "disclosureDate": "2026-10-19",
       "sample": 3000,
       "company": "PODERDATA PESQUISA, JORNALISMO E COMUNICACAO LTDA",
       "tradeName": "PODERDATA",
-      "contractors": []
+      "contractors": [
+        "PODERDATA PESQUISA, JORNALISMO E COMUNICACAO LTDA"
+      ]
     },
     "BR025872026": {
       "protocol": "BR025872026",
-      "registeredAt": "2026-09-15",
+      "registeredAt": "2026-09-15 13:23:37",
       "fieldStart": "2026-09-15",
       "fieldEnd": "2026-09-20",
       "disclosureDate": "2026-09-21",
       "sample": 2000,
       "company": "AMERICAN ANALYTICS DO BRASIL CONSULTORIA LTDA",
       "tradeName": "AMERICAN ANALYTICS",
-      "contractors": []
+      "contractors": [
+        "TIMES BRASIL MEDIA LTDA"
+      ]
     },
     "BR026152026": {
       "protocol": "BR026152026",
@@ -3901,14 +3988,16 @@
     },
     "BR027722026": {
       "protocol": "BR027722026",
-      "registeredAt": "2026-08-25",
+      "registeredAt": "2026-08-25 20:01:23",
       "fieldStart": "2026-08-25",
       "fieldEnd": "2026-08-29",
       "disclosureDate": "2026-08-30",
       "sample": 1100,
       "company": "SECTRAL SERVICOS E COMERCIO EM GERAL LTDA",
       "tradeName": "SECTRAL NEGOCIOS",
-      "contractors": []
+      "contractors": [
+        "MVR2 EMPREENDIMENTOS LTDA"
+      ]
     },
     "BR027772026": {
       "protocol": "BR027772026",
@@ -3977,14 +4066,16 @@
     },
     "BR028282026": {
       "protocol": "BR028282026",
-      "registeredAt": "2026-10-19",
+      "registeredAt": "2026-10-19 19:28:57",
       "fieldStart": "2026-10-23",
       "fieldEnd": "2026-10-24",
       "disclosureDate": "2026-10-25",
       "sample": 4000,
       "company": "PODERDATA PESQUISA, JORNALISMO E COMUNICACAO LTDA",
       "tradeName": "PODERDATA",
-      "contractors": []
+      "contractors": [
+        "PODERDATA PESQUISA, JORNALISMO E COMUNICACAO LTDA"
+      ]
     },
     "BR028422026": {
       "protocol": "BR028422026",
@@ -4040,25 +4131,29 @@
     },
     "BR029032026": {
       "protocol": "BR029032026",
-      "registeredAt": "2026-09-08",
+      "registeredAt": "2026-09-08 23:34:19",
       "fieldStart": "2026-09-08",
       "fieldEnd": "2026-09-13",
       "disclosureDate": "2026-09-14",
       "sample": 1100,
       "company": "SECTRAL SERVICOS E COMERCIO EM GERAL LTDA",
       "tradeName": "SECTRAL NEGOCIOS",
-      "contractors": []
+      "contractors": [
+        "MVR2 EMPREENDIMENTOS LTDA"
+      ]
     },
     "BR029282026": {
       "protocol": "BR029282026",
-      "registeredAt": "2026-09-26",
+      "registeredAt": "2026-09-26 12:30:55",
       "fieldStart": "2026-09-28",
       "fieldEnd": "2026-10-02",
       "disclosureDate": "2026-10-02",
       "sample": 2000,
       "company": "INSTITUTO FRANCA DE PESQUISAS LTDA",
       "tradeName": "INSTITUTO FRANCA DE PESQUISA PESQUISA E ASSESSORIA",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO FRANCA DE PESQUISAS LTDA"
+      ]
     },
     "BR029382026": {
       "protocol": "BR029382026",
@@ -4088,14 +4183,17 @@
     },
     "BR029492026": {
       "protocol": "BR029492026",
-      "registeredAt": "2026-10-02",
+      "registeredAt": "2026-10-02 21:49:24",
       "fieldStart": "2026-10-06",
       "fieldEnd": "2026-10-08",
       "disclosureDate": "2026-10-08",
       "sample": 2520,
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
+        "EMPRESA FOLHA DA MANHA S.A."
+      ]
     },
     "BR029502026": {
       "protocol": "BR029502026",
@@ -4112,14 +4210,16 @@
     },
     "BR029522026": {
       "protocol": "BR029522026",
-      "registeredAt": "2026-10-14",
+      "registeredAt": "2026-10-14 23:52:58",
       "fieldStart": "2026-10-15",
       "fieldEnd": "2026-10-19",
       "disclosureDate": "2026-10-20",
       "sample": 2000,
       "company": "REAL TIME MIDIA LTDA",
       "tradeName": "REAL TIME BIG DATA",
-      "contractors": []
+      "contractors": [
+        "REAL TIME MIDIA LTDA"
+      ]
     },
     "BR029582026": {
       "protocol": "BR029582026",
@@ -4162,14 +4262,16 @@
     },
     "BR029902026": {
       "protocol": "BR029902026",
-      "registeredAt": "2026-09-23",
+      "registeredAt": "2026-09-23 15:10:40",
       "fieldStart": "2026-09-24",
       "fieldEnd": "2026-09-28",
       "disclosureDate": "2026-09-29",
       "sample": 5000,
       "company": "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA.",
       "tradeName": "PALVER",
-      "contractors": []
+      "contractors": [
+        "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA."
+      ]
     },
     "BR030022026": {
       "protocol": "BR030022026",
@@ -4273,8 +4375,8 @@
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
       "contractors": [
-        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
-        "EMPRESA FOLHA DA MANHA S.A."
+        "EMPRESA FOLHA DA MANHA S.A.",
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
       ]
     },
     "BR031172026": {
@@ -4318,14 +4420,16 @@
     },
     "BR031422026": {
       "protocol": "BR031422026",
-      "registeredAt": "2026-09-24",
+      "registeredAt": "2026-09-24 00:28:48",
       "fieldStart": "2026-09-12",
       "fieldEnd": "2026-09-18",
       "disclosureDate": "2026-09-30",
       "sample": 2003,
       "company": "E P P EMPRESA DE PESQUISA E CONSULTORIA LTDA",
       "tradeName": "E P P",
-      "contractors": []
+      "contractors": [
+        "NORTE ARAGUAIA COMUNICACOES LTDA / ARAGUAIA COMUNICACOES"
+      ]
     },
     "BR031472026": {
       "protocol": "BR031472026",
@@ -4342,14 +4446,16 @@
     },
     "BR031632026": {
       "protocol": "BR031632026",
-      "registeredAt": "2026-10-15",
+      "registeredAt": "2026-10-15 20:38:51",
       "fieldStart": "2026-10-17",
       "fieldEnd": "2026-10-20",
       "disclosureDate": "2026-10-21",
       "sample": 1104,
       "company": "QUAEST PESQUISAS, CONSULTORIA E PROJETOS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
+      ]
     },
     "BR031722026": {
       "protocol": "BR031722026",
@@ -4379,14 +4485,16 @@
     },
     "BR031812026": {
       "protocol": "BR031812026",
-      "registeredAt": "2026-10-18",
+      "registeredAt": "2026-10-18 18:31:27",
       "fieldStart": "2026-10-19",
       "fieldEnd": "2026-10-23",
       "disclosureDate": "2026-10-24",
       "sample": 15554,
       "company": "INSTITUTO VERITA LTDA",
       "tradeName": "VERITA",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO VERITA LTDA"
+      ]
     },
     "BR031842026": {
       "protocol": "BR031842026",
@@ -4442,14 +4550,16 @@
     },
     "BR032592026": {
       "protocol": "BR032592026",
-      "registeredAt": "2026-10-17",
+      "registeredAt": "2026-10-17 17:00:49",
       "fieldStart": "2026-10-20",
       "fieldEnd": "2026-10-22",
       "disclosureDate": "2026-10-23",
       "sample": 2100,
       "company": "INSTITUTO VOX BRASIL OPINIAO E PESQUISAS LTDA",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO VOX BRASIL OPINIAO E PESQUISAS LTDA"
+      ]
     },
     "BR032602026": {
       "protocol": "BR032602026",
@@ -4492,14 +4602,16 @@
     },
     "BR033262026": {
       "protocol": "BR033262026",
-      "registeredAt": "2026-10-14",
+      "registeredAt": "2026-10-14 20:55:05",
       "fieldStart": "2026-10-13",
       "fieldEnd": "2026-10-16",
       "disclosureDate": "2026-10-20",
       "sample": 1141,
       "company": "INSTITUTO FRANCA DE PESQUISAS LTDA",
       "tradeName": "INSTITUTO FRANCA DE PESQUISA PESQUISA E ASSESSORIA",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO FRANCA DE PESQUISAS LTDA"
+      ]
     },
     "BR033462026": {
       "protocol": "BR033462026",
@@ -4516,14 +4628,16 @@
     },
     "BR033652026": {
       "protocol": "BR033652026",
-      "registeredAt": "2026-10-17",
+      "registeredAt": "2026-10-17 19:29:28",
       "fieldStart": "2026-10-19",
       "fieldEnd": "2026-10-21",
       "disclosureDate": "2026-10-23",
       "sample": 2000,
       "company": "INSTITUTO DATATRENDS LTDA",
       "tradeName": "DATATRENDS",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO DATATRENDS LTDA"
+      ]
     },
     "BR033962026": {
       "protocol": "BR033962026",
@@ -4553,14 +4667,16 @@
     },
     "BR034342026": {
       "protocol": "BR034342026",
-      "registeredAt": "2026-08-22",
+      "registeredAt": "2026-08-22 23:32:46",
       "fieldStart": "2026-08-23",
       "fieldEnd": "2026-08-25",
       "disclosureDate": "2026-08-28",
       "sample": 1500,
       "company": "DATAVERO PESQUISA E CONSULTORIA LTDA",
       "tradeName": "DATAVERO INSTITUTO DE PESQUISAS",
-      "contractors": []
+      "contractors": [
+        "TL COMUNICACAO E MARKETING LTDA"
+      ]
     },
     "BR034362026": {
       "protocol": "BR034362026",
@@ -4611,8 +4727,8 @@
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
       "contractors": [
-        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
-        "EMPRESA FOLHA DA MANHA S.A."
+        "EMPRESA FOLHA DA MANHA S.A.",
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
       ]
     },
     "BR034632026": {
@@ -4643,25 +4759,29 @@
     },
     "BR035152026": {
       "protocol": "BR035152026",
-      "registeredAt": "2026-08-24",
+      "registeredAt": "2026-08-24 15:57:17",
       "fieldStart": "2026-08-20",
       "fieldEnd": "2026-08-26",
       "disclosureDate": "2026-08-30",
       "sample": 1200,
       "company": "IPAT - INSTITUTO DE PESQUISAS A TRIBUNA LTDA",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "A TRIBUNA DE SANTOS JORNAL E EDITORA LIMITADA / A TRIBUNA"
+      ]
     },
     "BR035192026": {
       "protocol": "BR035192026",
-      "registeredAt": "2026-09-27",
+      "registeredAt": "2026-09-27 17:15:14",
       "fieldStart": "2026-09-30",
       "fieldEnd": "2026-10-02",
       "disclosureDate": "2026-10-03",
       "sample": 4000,
       "company": "PODERDATA PESQUISA, JORNALISMO E COMUNICACAO LTDA",
       "tradeName": "PODERDATA",
-      "contractors": []
+      "contractors": [
+        "PODERDATA PESQUISA, JORNALISMO E COMUNICACAO LTDA"
+      ]
     },
     "BR035342026": {
       "protocol": "BR035342026",
@@ -4730,14 +4850,16 @@
     },
     "BR035762026": {
       "protocol": "BR035762026",
-      "registeredAt": "2026-10-05",
+      "registeredAt": "2026-10-05 23:39:18",
       "fieldStart": "2026-10-07",
       "fieldEnd": "2026-10-09",
       "disclosureDate": "2026-10-11",
       "sample": 2000,
       "company": "INSTITUTO DATATRENDS LTDA",
       "tradeName": "DATATRENDS",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO DATATRENDS LTDA"
+      ]
     },
     "BR035932026": {
       "protocol": "BR035932026",
@@ -4768,14 +4890,16 @@
     },
     "BR036092026": {
       "protocol": "BR036092026",
-      "registeredAt": "2026-09-17",
+      "registeredAt": "2026-09-17 18:20:01",
       "fieldStart": "2026-09-19",
       "fieldEnd": "2026-09-22",
       "disclosureDate": "2026-09-23",
       "sample": 1104,
       "company": "QUAEST PESQUISAS, CONSULTORIA E PROJETOS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
+      ]
     },
     "BR036162026": {
       "protocol": "BR036162026",
@@ -4844,14 +4968,16 @@
     },
     "BR036632026": {
       "protocol": "BR036632026",
-      "registeredAt": "2026-10-03",
+      "registeredAt": "2026-10-03 20:07:05",
       "fieldStart": "2026-10-03",
       "fieldEnd": "2026-10-08",
       "disclosureDate": "2026-10-09",
       "sample": 5000,
       "company": "ATLASINTEL TECNOLOGIA DE DADOS LTDA",
       "tradeName": "ATLASINTEL",
-      "contractors": []
+      "contractors": [
+        "ATLASINTEL TECNOLOGIA DE DADOS LTDA"
+      ]
     },
     "BR036882026": {
       "protocol": "BR036882026",
@@ -4946,25 +5072,29 @@
     },
     "BR037622026": {
       "protocol": "BR037622026",
-      "registeredAt": "2026-09-23",
+      "registeredAt": "2026-09-23 15:26:53",
       "fieldStart": "2026-09-23",
       "fieldEnd": "2026-09-27",
       "disclosureDate": "2026-09-29",
       "sample": 800,
       "company": "ENFOQUE ASSESSORIA DE COMUNICACAO INTEGRADA LTDA - ME",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "ENFOQUE ASSESSORIA DE COMUNICACAO INTEGRADA LTDA - ME"
+      ]
     },
     "BR037642026": {
       "protocol": "BR037642026",
-      "registeredAt": "2026-10-10",
+      "registeredAt": "2026-10-10 18:02:19",
       "fieldStart": "2026-10-13",
       "fieldEnd": "2026-10-15",
       "disclosureDate": "2026-10-16",
       "sample": 2000,
       "company": "100% CIDADES PARTICIPACOES LTDA",
       "tradeName": "100 CIDADES",
-      "contractors": []
+      "contractors": [
+        "FUTURA CONSULTORIA E ASSESSORIA LTDA / FUTURA"
+      ]
     },
     "BR037752026": {
       "protocol": "BR037752026",
@@ -5033,14 +5163,16 @@
     },
     "BR038352026": {
       "protocol": "BR038352026",
-      "registeredAt": "2026-10-15",
+      "registeredAt": "2026-10-15 19:46:35",
       "fieldStart": "2026-10-17",
       "fieldEnd": "2026-10-20",
       "disclosureDate": "2026-10-21",
       "sample": 2400,
       "company": "GERP MERCADOLOGIA LTDA",
       "tradeName": "GRUPO GERP GERP MERCADO GERP OPINIAO GERPAUDIT",
-      "contractors": []
+      "contractors": [
+        "GERP MERCADOLOGIA LTDA"
+      ]
     },
     "BR038372026": {
       "protocol": "BR038372026",
@@ -5175,14 +5307,16 @@
     },
     "BR039292026": {
       "protocol": "BR039292026",
-      "registeredAt": "2026-09-21",
+      "registeredAt": "2026-09-21 16:23:52",
       "fieldStart": "2026-09-23",
       "fieldEnd": "2026-09-26",
       "disclosureDate": "2026-09-27",
       "sample": 2400,
       "company": "GERP MERCADOLOGIA LTDA",
       "tradeName": "GRUPO GERP GERP MERCADO GERP OPINIAO GERPAUDIT",
-      "contractors": []
+      "contractors": [
+        "GERP MERCADOLOGIA LTDA"
+      ]
     },
     "BR039302026": {
       "protocol": "BR039302026",
@@ -5277,14 +5411,16 @@
     },
     "BR040762026": {
       "protocol": "BR040762026",
-      "registeredAt": "2026-09-08",
+      "registeredAt": "2026-09-08 18:24:11",
       "fieldStart": "2026-09-11",
       "fieldEnd": "2026-09-13",
       "disclosureDate": "2026-09-14",
       "sample": 2000,
       "company": "NEXUS PESQUISA E INTELIGENCIA DE DADOS LTDA",
       "tradeName": "NEXUS",
-      "contractors": []
+      "contractors": [
+        "BANCO BTG PACTUAL S.A."
+      ]
     },
     "BR040782026": {
       "protocol": "BR040782026",
@@ -5418,14 +5554,16 @@
     },
     "BR042582026": {
       "protocol": "BR042582026",
-      "registeredAt": "2026-10-10",
+      "registeredAt": "2026-10-10 10:58:12",
       "fieldStart": "2026-10-13",
       "fieldEnd": "2026-10-15",
       "disclosureDate": "2026-10-16",
       "sample": 3000,
       "company": "PODERDATA PESQUISA, JORNALISMO E COMUNICACAO LTDA",
       "tradeName": "PODERDATA",
-      "contractors": []
+      "contractors": [
+        "PODERDATA PESQUISA, JORNALISMO E COMUNICACAO LTDA"
+      ]
     },
     "BR042812026": {
       "protocol": "BR042812026",
@@ -5494,25 +5632,29 @@
     },
     "BR043322026": {
       "protocol": "BR043322026",
-      "registeredAt": "2026-10-12",
+      "registeredAt": "2026-10-12 22:58:43",
       "fieldStart": "2026-10-15",
       "fieldEnd": "2026-10-17",
       "disclosureDate": "2026-10-18",
       "sample": 2100,
       "company": "INSTITUTO VOX BRASIL OPINIAO E PESQUISAS LTDA",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO VOX BRASIL OPINIAO E PESQUISAS LTDA"
+      ]
     },
     "BR043502026": {
       "protocol": "BR043502026",
-      "registeredAt": "2026-10-17",
+      "registeredAt": "2026-10-17 16:37:42",
       "fieldStart": "2026-10-20",
       "fieldEnd": "2026-10-22",
       "disclosureDate": "2026-10-23",
       "sample": 1500,
       "company": "IPESPE INST DE PESQUISAS SOCIAIS POLITICAS E ECONOMICAS",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "IPESPE INST DE PESQUISAS SOCIAIS POLITICAS E ECONOMICAS"
+      ]
     },
     "BR043552026": {
       "protocol": "BR043552026",
@@ -5566,14 +5708,16 @@
     },
     "BR043912026": {
       "protocol": "BR043912026",
-      "registeredAt": "2026-09-23",
+      "registeredAt": "2026-09-23 04:26:45",
       "fieldStart": "2026-09-23",
       "fieldEnd": "2026-09-28",
       "disclosureDate": "2026-09-29",
       "sample": 5000,
       "company": "ATLASINTEL TECNOLOGIA DE DADOS LTDA",
       "tradeName": "ATLASINTEL",
-      "contractors": []
+      "contractors": [
+        "ATLASINTEL TECNOLOGIA DE DADOS LTDA"
+      ]
     },
     "BR043962026": {
       "protocol": "BR043962026",
@@ -5604,14 +5748,16 @@
     },
     "BR044142026": {
       "protocol": "BR044142026",
-      "registeredAt": "2026-09-26",
+      "registeredAt": "2026-09-26 22:57:21",
       "fieldStart": "2026-09-28",
       "fieldEnd": "2026-09-30",
       "disclosureDate": "2026-10-02",
       "sample": 1200,
       "company": "INSTITUTO DATATRENDS LTDA",
       "tradeName": "DATATRENDS",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO DATATRENDS LTDA"
+      ]
     },
     "BR044182026": {
       "protocol": "BR044182026",
@@ -5641,36 +5787,42 @@
     },
     "BR044422026": {
       "protocol": "BR044422026",
-      "registeredAt": "2026-09-02",
+      "registeredAt": "2026-09-02 18:28:02",
       "fieldStart": "2026-09-04",
       "fieldEnd": "2026-09-07",
       "disclosureDate": "2026-09-08",
       "sample": 1104,
       "company": "QUAEST PESQUISAS, CONSULTORIA E PROJETOS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
+      ]
     },
     "BR044542026": {
       "protocol": "BR044542026",
-      "registeredAt": "2026-10-13",
+      "registeredAt": "2026-10-13 20:05:27",
       "fieldStart": "2026-10-15",
       "fieldEnd": "2026-10-17",
       "disclosureDate": "2026-10-19",
       "sample": 2000,
       "company": "INSTITUTO DATATRENDS LTDA",
       "tradeName": "DATATRENDS",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO DATATRENDS LTDA"
+      ]
     },
     "BR044672026": {
       "protocol": "BR044672026",
-      "registeredAt": "2026-09-20",
+      "registeredAt": "2026-09-20 21:36:45",
       "fieldStart": "2026-09-20",
       "fieldEnd": "2026-09-25",
       "disclosureDate": "2026-09-26",
       "sample": 40500,
       "company": "INSTITUTO VERITA LTDA",
       "tradeName": "VERITA",
-      "contractors": []
+      "contractors": [
+        "SISTEMA DE COMUNICACAO PANTANAL LTDA / REDE BRASIL DE TELEVISAO"
+      ]
     },
     "BR044702026": {
       "protocol": "BR044702026",
@@ -5700,14 +5852,16 @@
     },
     "BR044822026": {
       "protocol": "BR044822026",
-      "registeredAt": "2026-09-23",
+      "registeredAt": "2026-09-23 22:02:36",
       "fieldStart": "2026-09-24",
       "fieldEnd": "2026-09-28",
       "disclosureDate": "2026-09-29",
       "sample": 1600,
       "company": "REAL TIME MIDIA LTDA",
       "tradeName": "REAL TIME BIG DATA",
-      "contractors": []
+      "contractors": [
+        "REAL TIME MIDIA LTDA"
+      ]
     },
     "BR044852026": {
       "protocol": "BR044852026",
@@ -5750,14 +5904,16 @@
     },
     "BR044992026": {
       "protocol": "BR044992026",
-      "registeredAt": "2026-10-13",
+      "registeredAt": "2026-10-13 15:51:46",
       "fieldStart": "2026-10-16",
       "fieldEnd": "2026-10-18",
       "disclosureDate": "2026-10-19",
       "sample": 2000,
       "company": "NEXUS PESQUISA E INTELIGENCIA DE DADOS LTDA",
       "tradeName": "NEXUS",
-      "contractors": []
+      "contractors": [
+        "BANCO BTG PACTUAL S.A."
+      ]
     },
     "BR045152026": {
       "protocol": "BR045152026",
@@ -5774,14 +5930,16 @@
     },
     "BR045222026": {
       "protocol": "BR045222026",
-      "registeredAt": "2026-09-27",
+      "registeredAt": "2026-09-27 19:58:32",
       "fieldStart": "2026-09-26",
       "fieldEnd": "2026-10-02",
       "disclosureDate": "2026-10-03",
       "sample": 40500,
       "company": "INSTITUTO VERITA LTDA",
       "tradeName": "VERITA",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO VERITA LTDA"
+      ]
     },
     "BR045232026": {
       "protocol": "BR045232026",
@@ -5902,14 +6060,16 @@
     },
     "BR046122026": {
       "protocol": "BR046122026",
-      "registeredAt": "2026-10-15",
+      "registeredAt": "2026-10-15 21:00:40",
       "fieldStart": "2026-10-16",
       "fieldEnd": "2026-10-20",
       "disclosureDate": "2026-10-21",
       "sample": 5000,
       "company": "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA.",
       "tradeName": "PALVER",
-      "contractors": []
+      "contractors": [
+        "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA."
+      ]
     },
     "BR046232026": {
       "protocol": "BR046232026",
@@ -5921,8 +6081,8 @@
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
       "contractors": [
-        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
-        "EMPRESA FOLHA DA MANHA S.A."
+        "EMPRESA FOLHA DA MANHA S.A.",
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
       ]
     },
     "BR046272026": {
@@ -5940,14 +6100,16 @@
     },
     "BR046292026": {
       "protocol": "BR046292026",
-      "registeredAt": "2026-10-09",
+      "registeredAt": "2026-10-09 22:19:16",
       "fieldStart": "2026-10-13",
       "fieldEnd": "2026-10-14",
       "disclosureDate": "2026-10-15",
       "sample": 2000,
       "company": "INSTITUTO INDEXA PESQUISAS LTDA",
       "tradeName": "INDEXA PESQUISAS",
-      "contractors": []
+      "contractors": [
+        "AGENCIA ESTADO S.A / AGENCIA ESTADO"
+      ]
     },
     "BR046522026": {
       "protocol": "BR046522026",
@@ -6055,14 +6217,16 @@
     },
     "BR047562026": {
       "protocol": "BR047562026",
-      "registeredAt": "2026-09-27",
+      "registeredAt": "2026-09-27 11:53:30",
       "fieldStart": "2026-09-29",
       "fieldEnd": "2026-10-02",
       "disclosureDate": "2026-10-03",
       "sample": 2002,
       "company": "MDA-PESQUISA DE OPINIAO PUBLICA E CONSULT. ESTATIST. LTDA - EPP",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "CONFEDERACAO NACIONAL DO TRANSPORTE"
+      ]
     },
     "BR047612026": {
       "protocol": "BR047612026",
@@ -6157,14 +6321,16 @@
     },
     "BR048632026": {
       "protocol": "BR048632026",
-      "registeredAt": "2026-10-18",
+      "registeredAt": "2026-10-18 20:57:26",
       "fieldStart": "2026-10-21",
       "fieldEnd": "2026-10-23",
       "disclosureDate": "2026-10-24",
       "sample": 1537,
       "company": "INSTITUTO FRANCA DE PESQUISAS LTDA",
       "tradeName": "INSTITUTO FRANCA DE PESQUISA PESQUISA E ASSESSORIA",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO FRANCA DE PESQUISAS LTDA"
+      ]
     },
     "BR048922026": {
       "protocol": "BR048922026",
@@ -6376,14 +6542,16 @@
     },
     "BR051872026": {
       "protocol": "BR051872026",
-      "registeredAt": "2026-10-07",
+      "registeredAt": "2026-10-07 19:49:04",
       "fieldStart": "2026-10-14",
       "fieldEnd": "2026-10-16",
       "disclosureDate": "2026-10-13",
       "sample": 2400,
       "company": "GERP MERCADOLOGIA LTDA",
       "tradeName": "GRUPO GERP GERP MERCADO GERP OPINIAO GERPAUDIT",
-      "contractors": []
+      "contractors": [
+        "GERP MERCADOLOGIA LTDA"
+      ]
     },
     "BR051912026": {
       "protocol": "BR051912026",
@@ -6491,14 +6659,16 @@
     },
     "BR052682026": {
       "protocol": "BR052682026",
-      "registeredAt": "2026-09-18",
+      "registeredAt": "2026-09-18 17:12:03",
       "fieldStart": "2026-09-18",
       "fieldEnd": "2026-09-24",
       "disclosureDate": "2026-09-24",
       "sample": 2000,
       "company": "100% CIDADES PARTICIPACOES LTDA",
       "tradeName": "100 CIDADES",
-      "contractors": []
+      "contractors": [
+        "FUTURA CONSULTORIA E ASSESSORIA LTDA / FUTURA"
+      ]
     },
     "BR052862026": {
       "protocol": "BR052862026",
@@ -6653,8 +6823,8 @@
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
       "contractors": [
-        "EMPRESA FOLHA DA MANHA S.A.",
-        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
+        "EMPRESA FOLHA DA MANHA S.A."
       ]
     },
     "BR054712026": {
@@ -6815,14 +6985,16 @@
     },
     "BR056012026": {
       "protocol": "BR056012026",
-      "registeredAt": "2026-10-18",
+      "registeredAt": "2026-10-18 21:02:26",
       "fieldStart": "2026-10-23",
       "fieldEnd": "2026-10-23",
       "disclosureDate": "2026-10-24",
       "sample": 3000,
       "company": "COLECTTA INSTITUTO DE PESQUISA E ESTATISTICA LTDA",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "EDITORA BRAZIL ECONOMY LTDA"
+      ]
     },
     "BR056112026": {
       "protocol": "BR056112026",
@@ -7113,14 +7285,16 @@
     },
     "BR058472026": {
       "protocol": "BR058472026",
-      "registeredAt": "2026-09-27",
+      "registeredAt": "2026-09-27 14:56:04",
       "fieldStart": "2026-09-24",
       "fieldEnd": "2026-09-29",
       "disclosureDate": "2026-10-03",
       "sample": 1141,
       "company": "INSTITUTO FRANCA DE PESQUISAS LTDA",
       "tradeName": "INSTITUTO FRANCA DE PESQUISA PESQUISA E ASSESSORIA",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO FRANCA DE PESQUISAS LTDA"
+      ]
     },
     "BR058522026": {
       "protocol": "BR058522026",
@@ -7150,14 +7324,16 @@
     },
     "BR058692026": {
       "protocol": "BR058692026",
-      "registeredAt": "2026-09-23",
+      "registeredAt": "2026-09-23 19:43:04",
       "fieldStart": "2026-09-03",
       "fieldEnd": "2026-09-28",
       "disclosureDate": "2026-09-29",
       "sample": 6000,
       "company": "JOTA JORNALISMO S/A",
       "tradeName": "JOTA JORNALISMO",
-      "contractors": []
+      "contractors": [
+        "JOTA JORNALISMO S/A"
+      ]
     },
     "BR058832026": {
       "protocol": "BR058832026",
@@ -7318,25 +7494,29 @@
     },
     "BR060542026": {
       "protocol": "BR060542026",
-      "registeredAt": "2026-09-10",
+      "registeredAt": "2026-09-10 18:38:47",
       "fieldStart": "2026-09-10",
       "fieldEnd": "2026-09-12",
       "disclosureDate": "2026-09-16",
       "sample": 602,
       "company": "LUIZ MIGUEL DE OLIVEIRA",
       "tradeName": "L3 SISTEMAS E CONSULTORIA",
-      "contractors": []
+      "contractors": [
+        "LUIZ MIGUEL DE OLIVEIRA"
+      ]
     },
     "BR060702026": {
       "protocol": "BR060702026",
-      "registeredAt": "2026-10-17",
+      "registeredAt": "2026-10-17 21:47:29",
       "fieldStart": "2026-10-18",
       "fieldEnd": "2026-10-22",
       "disclosureDate": "2026-10-23",
       "sample": 15554,
       "company": "INSTITUTO VERITA LTDA",
       "tradeName": "VERITA",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO VERITA LTDA"
+      ]
     },
     "BR060912026": {
       "protocol": "BR060912026",
@@ -7366,14 +7546,16 @@
     },
     "BR061002026": {
       "protocol": "BR061002026",
-      "registeredAt": "2026-09-14",
+      "registeredAt": "2026-09-14 16:53:03",
       "fieldStart": "2026-09-04",
       "fieldEnd": "2026-09-09",
       "disclosureDate": "2026-09-20",
       "sample": 5000,
       "company": "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA.",
       "tradeName": "PALVER",
-      "contractors": []
+      "contractors": [
+        "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA."
+      ]
     },
     "BR061282026": {
       "protocol": "BR061282026",
@@ -7442,14 +7624,16 @@
     },
     "BR062212026": {
       "protocol": "BR062212026",
-      "registeredAt": "2026-09-11",
+      "registeredAt": "2026-09-11 19:02:04",
       "fieldStart": "2026-09-11",
       "fieldEnd": "2026-09-16",
       "disclosureDate": "2026-09-17",
       "sample": 5000,
       "company": "ATLASINTEL TECNOLOGIA DE DADOS LTDA",
       "tradeName": "ATLASINTEL",
-      "contractors": []
+      "contractors": [
+        "ATLASINTEL TECNOLOGIA DE DADOS LTDA"
+      ]
     },
     "BR062302026": {
       "protocol": "BR062302026",
@@ -7630,20 +7814,22 @@
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
       "contractors": [
-        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
-        "EMPRESA FOLHA DA MANHA S.A."
+        "EMPRESA FOLHA DA MANHA S.A.",
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
       ]
     },
     "BR063802026": {
       "protocol": "BR063802026",
-      "registeredAt": "2026-10-18",
+      "registeredAt": "2026-10-18 14:44:39",
       "fieldStart": "2026-10-18",
       "fieldEnd": "2026-10-23",
       "disclosureDate": "2026-10-24",
       "sample": 5000,
       "company": "ATLASINTEL TECNOLOGIA DE DADOS LTDA",
       "tradeName": "ATLASINTEL",
-      "contractors": []
+      "contractors": [
+        "ATLASINTEL TECNOLOGIA DE DADOS LTDA"
+      ]
     },
     "BR063842026": {
       "protocol": "BR063842026",
@@ -7660,25 +7846,29 @@
     },
     "BR063892026": {
       "protocol": "BR063892026",
-      "registeredAt": "2026-09-21",
+      "registeredAt": "2026-09-21 18:20:22",
       "fieldStart": "2026-09-22",
       "fieldEnd": "2026-09-26",
       "disclosureDate": "2026-09-27",
       "sample": 2000,
       "company": "INSTITUTO GAZETA LTDA",
       "tradeName": "IGAPE- INSTITUTO GAZETA DE PEQUISAS",
-      "contractors": []
+      "contractors": [
+        "TV ATUAL LTDA / TV ATUAL"
+      ]
     },
     "BR063962026": {
       "protocol": "BR063962026",
-      "registeredAt": "2026-10-14",
+      "registeredAt": "2026-10-14 21:57:12",
       "fieldStart": "2026-10-15",
       "fieldEnd": "2026-10-19",
       "disclosureDate": "2026-10-20",
       "sample": 15554,
       "company": "INSTITUTO VERITA LTDA",
       "tradeName": "VERITA",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO VERITA LTDA"
+      ]
     },
     "BR064232026": {
       "protocol": "BR064232026",
@@ -7812,25 +8002,30 @@
     },
     "BR065202026": {
       "protocol": "BR065202026",
-      "registeredAt": "2026-09-22",
+      "registeredAt": "2026-09-22 23:24:08",
       "fieldStart": "2026-09-24",
       "fieldEnd": "2026-09-27",
       "disclosureDate": "2026-09-28",
       "sample": 2004,
       "company": "QUAEST PESQUISAS, CONSULTORIA E PROJETOS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
+        "EDITORA GLOBO S/A / EDITORA GLOBO"
+      ]
     },
     "BR065232026": {
       "protocol": "BR065232026",
-      "registeredAt": "2026-10-20",
+      "registeredAt": "2026-10-20 21:22:37",
       "fieldStart": "2026-10-23",
       "fieldEnd": "2026-10-24",
       "disclosureDate": "2026-10-26",
       "sample": 2000,
       "company": "A J TECH LTDA",
       "tradeName": "VETOR TECNOLOGIA E PESQUISAS",
-      "contractors": []
+      "contractors": [
+        "CONECTA PIAUI PRODUTORA E COMUNICACAO LTDA / CONECTA PIAUI PORTAL E PRODUTORA"
+      ]
     },
     "BR065372026": {
       "protocol": "BR065372026",
@@ -7873,14 +8068,16 @@
     },
     "BR065712026": {
       "protocol": "BR065712026",
-      "registeredAt": "2026-09-18",
+      "registeredAt": "2026-09-18 22:44:43",
       "fieldStart": "2026-09-19",
       "fieldEnd": "2026-09-23",
       "disclosureDate": "2026-09-24",
       "sample": 1100,
       "company": "SECTRAL SERVICOS E COMERCIO EM GERAL LTDA",
       "tradeName": "SECTRAL NEGOCIOS",
-      "contractors": []
+      "contractors": [
+        "MVR2 EMPREENDIMENTOS LTDA"
+      ]
     },
     "BR065972026": {
       "protocol": "BR065972026",
@@ -7910,14 +8107,16 @@
     },
     "BR066142026": {
       "protocol": "BR066142026",
-      "registeredAt": "2026-10-15",
+      "registeredAt": "2026-10-15 18:15:16",
       "fieldStart": "2026-10-19",
       "fieldEnd": "2026-10-20",
       "disclosureDate": "2026-10-21",
       "sample": 2000,
       "company": "100% CIDADES PARTICIPACOES LTDA",
       "tradeName": "100 CIDADES",
-      "contractors": []
+      "contractors": [
+        "FUTURA CONSULTORIA E ASSESSORIA LTDA / FUTURA"
+      ]
     },
     "BR066292026": {
       "protocol": "BR066292026",
@@ -7934,14 +8133,16 @@
     },
     "BR066492026": {
       "protocol": "BR066492026",
-      "registeredAt": "2026-10-18",
+      "registeredAt": "2026-10-18 21:34:23",
       "fieldStart": "2026-10-19",
       "fieldEnd": "2026-10-23",
       "disclosureDate": "2026-10-24",
       "sample": 1067,
       "company": "INSTITUTO FRANCA DE PESQUISAS LTDA",
       "tradeName": "INSTITUTO FRANCA DE PESQUISA PESQUISA E ASSESSORIA",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO FRANCA DE PESQUISAS LTDA"
+      ]
     },
     "BR066802026": {
       "protocol": "BR066802026",
@@ -8010,14 +8211,16 @@
     },
     "BR067152026": {
       "protocol": "BR067152026",
-      "registeredAt": "2026-10-13",
+      "registeredAt": "2026-10-13 17:00:16",
       "fieldStart": "2026-10-16",
       "fieldEnd": "2026-10-17",
       "disclosureDate": "2026-10-19",
       "sample": 2000,
       "company": "100% CIDADES PARTICIPACOES LTDA",
       "tradeName": "100 CIDADES",
-      "contractors": []
+      "contractors": [
+        "FUTURA CONSULTORIA E ASSESSORIA LTDA / FUTURA"
+      ]
     },
     "BR067202026": {
       "protocol": "BR067202026",
@@ -8100,14 +8303,16 @@
     },
     "BR067992026": {
       "protocol": "BR067992026",
-      "registeredAt": "2026-10-06",
+      "registeredAt": "2026-10-06 21:55:35",
       "fieldStart": "2026-10-08",
       "fieldEnd": "2026-10-11",
       "disclosureDate": "2026-10-12",
       "sample": 1104,
       "company": "QUAEST PESQUISAS, CONSULTORIA E PROJETOS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
+      ]
     },
     "BR068232026": {
       "protocol": "BR068232026",
@@ -8132,8 +8337,8 @@
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
       "contractors": [
-        "EMPRESA FOLHA DA MANHA S.A.",
-        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
+        "EMPRESA FOLHA DA MANHA S.A."
       ]
     },
     "BR069292026": {
@@ -8151,14 +8356,16 @@
     },
     "BR069572026": {
       "protocol": "BR069572026",
-      "registeredAt": "2026-10-14",
+      "registeredAt": "2026-10-14 13:22:24",
       "fieldStart": "2026-10-22",
       "fieldEnd": "2026-10-23",
       "disclosureDate": "2026-10-20",
       "sample": 3000,
       "company": "VETOR ARROW INSTITUTO DE PESQUISA E OPINIAO LTDA",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "VETOR ARROW INSTITUTO DE PESQUISA E OPINIAO LTDA"
+      ]
     },
     "BR069692026": {
       "protocol": "BR069692026",
@@ -8457,8 +8664,8 @@
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
       "contractors": [
-        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
-        "EMPRESA FOLHA DA MANHA S.A."
+        "EMPRESA FOLHA DA MANHA S.A.",
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
       ]
     },
     "BR071932026": {
@@ -8775,14 +8982,16 @@
     },
     "BR075572026": {
       "protocol": "BR075572026",
-      "registeredAt": "2026-09-22",
+      "registeredAt": "2026-09-22 18:25:45",
       "fieldStart": "2026-09-25",
       "fieldEnd": "2026-09-27",
       "disclosureDate": "2026-09-28",
       "sample": 2000,
       "company": "NEXUS PESQUISA E INTELIGENCIA DE DADOS LTDA",
       "tradeName": "NEXUS",
-      "contractors": []
+      "contractors": [
+        "BANCO BTG PACTUAL S.A."
+      ]
     },
     "BR075852026": {
       "protocol": "BR075852026",
@@ -8955,14 +9164,16 @@
     },
     "BR078062026": {
       "protocol": "BR078062026",
-      "registeredAt": "2026-08-20",
+      "registeredAt": "2026-08-20 09:43:08",
       "fieldStart": "2026-07-27",
       "fieldEnd": "2026-08-24",
       "disclosureDate": "2026-08-26",
       "sample": 6000,
       "company": "JOTA JORNALISMO S/A",
       "tradeName": "JOTA JORNALISMO",
-      "contractors": []
+      "contractors": [
+        "JOTA JORNALISMO S/A"
+      ]
     },
     "BR078102026": {
       "protocol": "BR078102026",
@@ -9018,14 +9229,16 @@
     },
     "BR078442026": {
       "protocol": "BR078442026",
-      "registeredAt": "2026-09-26",
+      "registeredAt": "2026-09-26 13:48:58",
       "fieldStart": "2026-09-30",
       "fieldEnd": "2026-10-02",
       "disclosureDate": "2026-10-02",
       "sample": 1500,
       "company": "DATAVERO PESQUISA E CONSULTORIA LTDA",
       "tradeName": "DATAVERO INSTITUTO DE PESQUISAS",
-      "contractors": []
+      "contractors": [
+        "TL COMUNICACAO E MARKETING LTDA"
+      ]
     },
     "BR078552026": {
       "protocol": "BR078552026",
@@ -9081,14 +9294,16 @@
     },
     "BR078772026": {
       "protocol": "BR078772026",
-      "registeredAt": "2026-10-07",
+      "registeredAt": "2026-10-07 19:04:46",
       "fieldStart": "2026-10-08",
       "fieldEnd": "2026-10-12",
       "disclosureDate": "2026-10-13",
       "sample": 2400,
       "company": "GERP MERCADOLOGIA LTDA",
       "tradeName": "GRUPO GERP GERP MERCADO GERP OPINIAO GERPAUDIT",
-      "contractors": []
+      "contractors": [
+        "GERP MERCADOLOGIA LTDA"
+      ]
     },
     "BR078882026": {
       "protocol": "BR078882026",
@@ -9105,25 +9320,29 @@
     },
     "BR078962026": {
       "protocol": "BR078962026",
-      "registeredAt": "2026-10-14",
+      "registeredAt": "2026-10-14 19:58:32",
       "fieldStart": "2026-10-16",
       "fieldEnd": "2026-10-20",
       "disclosureDate": "2026-10-20",
       "sample": 3000,
       "company": "INSTITUTO FRANCA DE PESQUISAS LTDA",
       "tradeName": "INSTITUTO FRANCA DE PESQUISA PESQUISA E ASSESSORIA",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO FRANCA DE PESQUISAS LTDA"
+      ]
     },
     "BR078982026": {
       "protocol": "BR078982026",
-      "registeredAt": "2026-09-27",
+      "registeredAt": "2026-09-27 23:53:07",
       "fieldStart": "2026-09-28",
       "fieldEnd": "2026-09-30",
       "disclosureDate": "2026-10-03",
       "sample": 602,
       "company": "LUIZ MIGUEL DE OLIVEIRA",
       "tradeName": "L3 SISTEMAS E CONSULTORIA",
-      "contractors": []
+      "contractors": [
+        "LUIZ MIGUEL DE OLIVEIRA"
+      ]
     },
     "BR079022026": {
       "protocol": "BR079022026",
@@ -9180,25 +9399,29 @@
     },
     "BR079262026": {
       "protocol": "BR079262026",
-      "registeredAt": "2026-10-16",
+      "registeredAt": "2026-10-16 20:32:06",
       "fieldStart": "2026-10-19",
       "fieldEnd": "2026-10-21",
       "disclosureDate": "2026-10-22",
       "sample": 4000,
       "company": "PODERDATA PESQUISA, JORNALISMO E COMUNICACAO LTDA",
       "tradeName": "PODERDATA",
-      "contractors": []
+      "contractors": [
+        "PODERDATA PESQUISA, JORNALISMO E COMUNICACAO LTDA"
+      ]
     },
     "BR079322026": {
       "protocol": "BR079322026",
-      "registeredAt": "2026-09-03",
+      "registeredAt": "2026-09-03 21:07:01",
       "fieldStart": "2026-09-04",
       "fieldEnd": "2026-09-08",
       "disclosureDate": "2026-09-09",
       "sample": 1600,
       "company": "REAL TIME MIDIA LTDA",
       "tradeName": "REAL TIME BIG DATA",
-      "contractors": []
+      "contractors": [
+        "REAL TIME MIDIA LTDA"
+      ]
     },
     "BR079332026": {
       "protocol": "BR079332026",
@@ -9307,14 +9530,16 @@
     },
     "BR079972026": {
       "protocol": "BR079972026",
-      "registeredAt": "2026-10-07",
+      "registeredAt": "2026-10-07 16:13:35",
       "fieldStart": "2026-10-10",
       "fieldEnd": "2026-10-12",
       "disclosureDate": "2026-10-13",
       "sample": 2000,
       "company": "NEXUS PESQUISA E INTELIGENCIA DE DADOS LTDA",
       "tradeName": "NEXUS",
-      "contractors": []
+      "contractors": [
+        "BANCO BTG PACTUAL S.A."
+      ]
     },
     "BR080122026": {
       "protocol": "BR080122026",
@@ -9357,14 +9582,16 @@
     },
     "BR080282026": {
       "protocol": "BR080282026",
-      "registeredAt": "2026-10-09",
+      "registeredAt": "2026-10-09 18:26:01",
       "fieldStart": "2026-10-10",
       "fieldEnd": "2026-10-14",
       "disclosureDate": "2026-10-15",
       "sample": 5000,
       "company": "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA.",
       "tradeName": "PALVER",
-      "contractors": []
+      "contractors": [
+        "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA."
+      ]
     },
     "BR080322026": {
       "protocol": "BR080322026",
@@ -9381,14 +9608,17 @@
     },
     "BR080392026": {
       "protocol": "BR080392026",
-      "registeredAt": "2026-09-25",
+      "registeredAt": "2026-09-25 19:31:33",
       "fieldStart": "2026-09-28",
       "fieldEnd": "2026-10-01",
       "disclosureDate": "2026-10-01",
       "sample": 2506,
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
+        "EMPRESA FOLHA DA MANHA S.A."
+      ]
     },
     "BR080532026": {
       "protocol": "BR080532026",
@@ -9444,14 +9674,16 @@
     },
     "BR080932026": {
       "protocol": "BR080932026",
-      "registeredAt": "2026-09-05",
+      "registeredAt": "2026-09-05 21:41:29",
       "fieldStart": "2026-09-06",
       "fieldEnd": "2026-09-11",
       "disclosureDate": "2026-09-11",
       "sample": 40500,
       "company": "INSTITUTO VERITA LTDA",
       "tradeName": "VERITA",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO VERITA LTDA"
+      ]
     },
     "BR081012026": {
       "protocol": "BR081012026",
@@ -9481,14 +9713,16 @@
     },
     "BR081342026": {
       "protocol": "BR081342026",
-      "registeredAt": "2026-10-02",
+      "registeredAt": "2026-10-02 21:16:23",
       "fieldStart": "2026-10-05",
       "fieldEnd": "2026-10-07",
       "disclosureDate": "2026-10-08",
       "sample": 3000,
       "company": "PODERDATA PESQUISA, JORNALISMO E COMUNICACAO LTDA",
       "tradeName": "PODERDATA",
-      "contractors": []
+      "contractors": [
+        "PODERDATA PESQUISA, JORNALISMO E COMUNICACAO LTDA"
+      ]
     },
     "BR081512026": {
       "protocol": "BR081512026",
@@ -9518,14 +9752,16 @@
     },
     "BR081682026": {
       "protocol": "BR081682026",
-      "registeredAt": "2026-09-23",
+      "registeredAt": "2026-09-23 14:23:33",
       "fieldStart": "2026-10-01",
       "fieldEnd": "2026-10-03",
       "disclosureDate": "2026-09-29",
       "sample": 2400,
       "company": "GERP MERCADOLOGIA LTDA",
       "tradeName": "GRUPO GERP GERP MERCADO GERP OPINIAO GERPAUDIT",
-      "contractors": []
+      "contractors": [
+        "GERP MERCADOLOGIA LTDA"
+      ]
     },
     "BR081842026": {
       "protocol": "BR081842026",
@@ -9555,14 +9791,16 @@
     },
     "BR082342026": {
       "protocol": "BR082342026",
-      "registeredAt": "2026-10-18",
+      "registeredAt": "2026-10-18 17:18:22",
       "fieldStart": "2026-10-23",
       "fieldEnd": "2026-10-24",
       "disclosureDate": "2026-10-24",
       "sample": 2000,
       "company": "NEXUS PESQUISA E INTELIGENCIA DE DADOS LTDA",
       "tradeName": "NEXUS",
-      "contractors": []
+      "contractors": [
+        "BANCO BTG PACTUAL S.A."
+      ]
     },
     "BR082362026": {
       "protocol": "BR082362026",
@@ -9579,14 +9817,16 @@
     },
     "BR082512026": {
       "protocol": "BR082512026",
-      "registeredAt": "2026-10-15",
+      "registeredAt": "2026-10-15 09:04:44",
       "fieldStart": "2026-10-15",
       "fieldEnd": "2026-10-19",
       "disclosureDate": "2026-10-21",
       "sample": 1500,
       "company": "BOAS IDEIAS INTELIGENCIA EM PESQUISA E ESTRATEGIA DIGITAL LTDA",
       "tradeName": "BOAS IDEIAS, ESTRATEGIA E INTELIGENCIA DIGITAL.",
-      "contractors": []
+      "contractors": [
+        "CANAL MEIO S.A."
+      ]
     },
     "BR082652026": {
       "protocol": "BR082652026",
@@ -9741,8 +9981,8 @@
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
       "contractors": [
-        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
-        "EMPRESA FOLHA DA MANHA S.A."
+        "EMPRESA FOLHA DA MANHA S.A.",
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
       ]
     },
     "BR084672026": {
@@ -9760,14 +10000,16 @@
     },
     "BR084742026": {
       "protocol": "BR084742026",
-      "registeredAt": "2026-09-26",
+      "registeredAt": "2026-09-26 09:17:42",
       "fieldStart": "2026-09-29",
       "fieldEnd": "2026-10-01",
       "disclosureDate": "2026-10-02",
       "sample": 1500,
       "company": "BADRA COMUNICACAO LTDA",
       "tradeName": "BADRA COMUNICACAO",
-      "contractors": []
+      "contractors": [
+        "BADRA COMUNICACAO LTDA"
+      ]
     },
     "BR084762026": {
       "protocol": "BR084762026",
@@ -9797,14 +10039,16 @@
     },
     "BR084962026": {
       "protocol": "BR084962026",
-      "registeredAt": "2026-10-17",
+      "registeredAt": "2026-10-17 19:06:34",
       "fieldStart": "2026-10-18",
       "fieldEnd": "2026-10-22",
       "disclosureDate": "2026-10-23",
       "sample": 1200,
       "company": "ALFA INTELIGENCIA E SERVICOS DE SOFTWARE E OPINIAO S/A",
       "tradeName": "ALFA INTELIGENCIA",
-      "contractors": []
+      "contractors": [
+        "ALFA INTELIGENCIA E SERVICOS DE SOFTWARE E OPINIAO S/A"
+      ]
     },
     "BR084992026": {
       "protocol": "BR084992026",
@@ -9860,14 +10104,17 @@
     },
     "BR085352026": {
       "protocol": "BR085352026",
-      "registeredAt": "2026-10-15",
+      "registeredAt": "2026-10-15 21:33:45",
       "fieldStart": "2026-10-17",
       "fieldEnd": "2026-10-20",
       "disclosureDate": "2026-10-21",
       "sample": 2154,
       "company": "QUAEST PESQUISAS, CONSULTORIA E PROJETOS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "EDITORA GLOBO S/A / EDITORA GLOBO",
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
+      ]
     },
     "BR085402026": {
       "protocol": "BR085402026",
@@ -10040,25 +10287,29 @@
     },
     "BR086912026": {
       "protocol": "BR086912026",
-      "registeredAt": "2026-09-10",
+      "registeredAt": "2026-09-10 23:20:54",
       "fieldStart": "2026-09-12",
       "fieldEnd": "2026-09-14",
       "disclosureDate": "2026-09-16",
       "sample": 2000,
       "company": "INSTITUTO DATATRENDS LTDA",
       "tradeName": "DATATRENDS",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO DATATRENDS LTDA"
+      ]
     },
     "BR087062026": {
       "protocol": "BR087062026",
-      "registeredAt": "2026-09-24",
+      "registeredAt": "2026-09-24 21:28:48",
       "fieldStart": "2026-09-25",
       "fieldEnd": "2026-09-28",
       "disclosureDate": "2026-09-30",
       "sample": 2000,
       "company": "BOAS IDEIAS INTELIGENCIA EM PESQUISA E ESTRATEGIA DIGITAL LTDA",
       "tradeName": "BOAS IDEIAS, ESTRATEGIA E INTELIGENCIA DIGITAL.",
-      "contractors": []
+      "contractors": [
+        "CANAL MEIO S.A."
+      ]
     },
     "BR087282026": {
       "protocol": "BR087282026",
@@ -10075,14 +10326,17 @@
     },
     "BR087292026": {
       "protocol": "BR087292026",
-      "registeredAt": "2026-10-08",
+      "registeredAt": "2026-10-08 23:51:00",
       "fieldStart": "2026-10-10",
       "fieldEnd": "2026-10-13",
       "disclosureDate": "2026-10-14",
       "sample": 2154,
       "company": "QUAEST PESQUISAS, CONSULTORIA E PROJETOS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
+        "EDITORA GLOBO S/A / EDITORA GLOBO"
+      ]
     },
     "BR087342026": {
       "protocol": "BR087342026",
@@ -10240,14 +10494,16 @@
     },
     "BR088092026": {
       "protocol": "BR088092026",
-      "registeredAt": "2026-10-12",
+      "registeredAt": "2026-10-12 17:02:30",
       "fieldStart": "2026-10-13",
       "fieldEnd": "2026-10-16",
       "disclosureDate": "2026-10-18",
       "sample": 3999,
       "company": "J J COELHO",
       "tradeName": "INSTITUTO PHOENIX & ASSOCIADOS",
-      "contractors": []
+      "contractors": [
+        "FRANCO & RODRIGUES COMUNICACAO SOCIAL E EMPREENDIMENTOS LTDA / JORNAL CORREIO CONTINENTAL RO"
+      ]
     },
     "BR088272026": {
       "protocol": "BR088272026",
@@ -10407,14 +10663,16 @@
     },
     "BR090272026": {
       "protocol": "BR090272026",
-      "registeredAt": "2026-09-21",
+      "registeredAt": "2026-09-21 16:01:07",
       "fieldStart": "2026-09-17",
       "fieldEnd": "2026-09-23",
       "disclosureDate": "2026-09-27",
       "sample": 1200,
       "company": "IPAT - INSTITUTO DE PESQUISAS A TRIBUNA LTDA",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "A TRIBUNA DE SANTOS JORNAL E EDITORA LIMITADA / A TRIBUNA"
+      ]
     },
     "BR090512026": {
       "protocol": "BR090512026",
@@ -10561,25 +10819,30 @@
     },
     "BR091582026": {
       "protocol": "BR091582026",
-      "registeredAt": "2026-10-18",
+      "registeredAt": "2026-10-18 12:32:57",
       "fieldStart": "2026-10-23",
       "fieldEnd": "2026-10-24",
       "disclosureDate": "2026-10-24",
       "sample": 3702,
       "company": "QUAEST PESQUISAS, CONSULTORIA E PROJETOS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "EDITORA GLOBO S/A / EDITORA GLOBO",
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
+      ]
     },
     "BR091892026": {
       "protocol": "BR091892026",
-      "registeredAt": "2026-09-22",
+      "registeredAt": "2026-09-22 23:48:54",
       "fieldStart": "2026-09-24",
       "fieldEnd": "2026-09-26",
       "disclosureDate": "2026-09-28",
       "sample": 401,
       "company": "VIAVOX CONSULTORIA ADMINISTRATIVA E PESQUISAS DE OPINIAO LTDA",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "SOCIEDADE TRESPONTANA DE RADIODIFUSAO LTDA"
+      ]
     },
     "BR092562026": {
       "protocol": "BR092562026",
@@ -10661,14 +10924,16 @@
     },
     "BR093272026": {
       "protocol": "BR093272026",
-      "registeredAt": "2026-10-16",
+      "registeredAt": "2026-10-16 19:37:25",
       "fieldStart": "2026-10-21",
       "fieldEnd": "2026-10-24",
       "disclosureDate": "2026-10-22",
       "sample": 2400,
       "company": "GERP MERCADOLOGIA LTDA",
       "tradeName": "GRUPO GERP GERP MERCADO GERP OPINIAO GERPAUDIT",
-      "contractors": []
+      "contractors": [
+        "GERP MERCADOLOGIA LTDA"
+      ]
     },
     "BR093462026": {
       "protocol": "BR093462026",
@@ -10706,8 +10971,8 @@
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
       "contractors": [
-        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
-        "EMPRESA FOLHA DA MANHA S.A."
+        "EMPRESA FOLHA DA MANHA S.A.",
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
       ]
     },
     "BR093772026": {
@@ -10725,14 +10990,16 @@
     },
     "BR093852026": {
       "protocol": "BR093852026",
-      "registeredAt": "2026-09-27",
+      "registeredAt": "2026-09-27 21:41:58",
       "fieldStart": "2026-09-28",
       "fieldEnd": "2026-10-01",
       "disclosureDate": "2026-10-03",
       "sample": 1064,
       "company": "NILSON ANTONIO GONCALVES DE SOUZA LTDA",
       "tradeName": "CLENIX COMUNICACAO",
-      "contractors": []
+      "contractors": [
+        "NILSON ANTONIO GONCALVES DE SOUZA LTDA"
+      ]
     },
     "BR094172026": {
       "protocol": "BR094172026",
@@ -10788,14 +11055,16 @@
     },
     "BR094592026": {
       "protocol": "BR094592026",
-      "registeredAt": "2026-10-18",
+      "registeredAt": "2026-10-18 21:36:16",
       "fieldStart": "2026-10-19",
       "fieldEnd": "2026-10-23",
       "disclosureDate": "2026-10-24",
       "sample": 1067,
       "company": "INSTITUTO FRANCA DE PESQUISAS LTDA",
       "tradeName": "INSTITUTO FRANCA DE PESQUISA PESQUISA E ASSESSORIA",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO FRANCA DE PESQUISAS LTDA"
+      ]
     },
     "BR094652026": {
       "protocol": "BR094652026",
@@ -10851,14 +11120,16 @@
     },
     "BR095032026": {
       "protocol": "BR095032026",
-      "registeredAt": "2026-09-25",
+      "registeredAt": "2026-09-25 20:38:22",
       "fieldStart": "2026-09-26",
       "fieldEnd": "2026-09-30",
       "disclosureDate": "2026-10-01",
       "sample": 2000,
       "company": "REAL TIME MIDIA LTDA",
       "tradeName": "REAL TIME BIG DATA",
-      "contractors": []
+      "contractors": [
+        "REAL TIME MIDIA LTDA"
+      ]
     },
     "BR095172026": {
       "protocol": "BR095172026",
@@ -10928,14 +11199,17 @@
     },
     "BR095402026": {
       "protocol": "BR095402026",
-      "registeredAt": "2026-10-18",
+      "registeredAt": "2026-10-18 17:16:56",
       "fieldStart": "2026-10-23",
       "fieldEnd": "2026-10-24",
       "disclosureDate": "2026-10-24",
       "sample": 4050,
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA",
+        "EMPRESA FOLHA DA MANHA S.A."
+      ]
     },
     "BR095802026": {
       "protocol": "BR095802026",
@@ -10978,14 +11252,16 @@
     },
     "BR095872026": {
       "protocol": "BR095872026",
-      "registeredAt": "2026-09-18",
+      "registeredAt": "2026-09-18 16:31:33",
       "fieldStart": "2026-09-20",
       "fieldEnd": "2026-09-23",
       "disclosureDate": "2026-09-24",
       "sample": 5000,
       "company": "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA.",
       "tradeName": "PALVER",
-      "contractors": []
+      "contractors": [
+        "PALVER CONSULTORIA E DESENVOLVIMENTO TECNOLOGICO LTDA."
+      ]
     },
     "BR095942026": {
       "protocol": "BR095942026",
@@ -11041,14 +11317,16 @@
     },
     "BR096232026": {
       "protocol": "BR096232026",
-      "registeredAt": "2026-10-03",
+      "registeredAt": "2026-10-03 22:12:46",
       "fieldStart": "2026-10-05",
       "fieldEnd": "2026-10-07",
       "disclosureDate": "2026-10-09",
       "sample": 2100,
       "company": "INSTITUTO VOX BRASIL OPINIAO E PESQUISAS LTDA",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "INSTITUTO VOX BRASIL OPINIAO E PESQUISAS LTDA"
+      ]
     },
     "BR096242026": {
       "protocol": "BR096242026",
@@ -11104,14 +11382,16 @@
     },
     "BR096702026": {
       "protocol": "BR096702026",
-      "registeredAt": "2026-10-17",
+      "registeredAt": "2026-10-17 17:03:14",
       "fieldStart": "2026-10-19",
       "fieldEnd": "2026-10-22",
       "disclosureDate": "2026-10-23",
       "sample": 2000,
       "company": "REAL TIME MIDIA LTDA",
       "tradeName": "REAL TIME BIG DATA",
-      "contractors": []
+      "contractors": [
+        "REAL TIME MIDIA LTDA"
+      ]
     },
     "BR097022026": {
       "protocol": "BR097022026",
@@ -11141,25 +11421,30 @@
     },
     "BR097092026": {
       "protocol": "BR097092026",
-      "registeredAt": "2026-10-16",
+      "registeredAt": "2026-10-16 21:18:52",
       "fieldStart": "2026-10-20",
       "fieldEnd": "2026-10-22",
       "disclosureDate": "2026-10-22",
       "sample": 2520,
       "company": "DATAFOLHA INSTITUTO DE PESQUISAS LTDA.",
       "tradeName": "",
-      "contractors": []
+      "contractors": [
+        "EMPRESA FOLHA DA MANHA S.A.",
+        "GLOBO COMUNICACAO E PARTICIPACOES S/A / TV/REDE/GLOBO.COM/CANAIS GLOBO/GLOBOPLAY/ELETROMIDIA"
+      ]
     },
     "BR097262026": {
       "protocol": "BR097262026",
-      "registeredAt": "2026-10-18",
+      "registeredAt": "2026-10-18 10:57:51",
       "fieldStart": "2026-10-21",
       "fieldEnd": "2026-10-24",
       "disclosureDate": "2026-10-24",
       "sample": 2000,
       "company": "100% CIDADES PARTICIPACOES LTDA",
       "tradeName": "100 CIDADES",
-      "contractors": []
+      "contractors": [
+        "FUTURA CONSULTORIA E ASSESSORIA LTDA / FUTURA"
+      ]
     },
     "BR097422026": {
       "protocol": "BR097422026",
